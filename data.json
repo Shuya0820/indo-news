@@ -50,7 +50,6 @@
     }
   },
   "dates": [
-    "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-16",
@@ -63,9 +62,566 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "data": {
+    "2026-12-27": {
+      "generated_at": "2026-12-27T10:01:24.581753+08:00",
+      "categories": {
+        "經濟與匯率": [
+          {
+            "title": "Aturan Terbit, Batas Konversi DHE SDA ke Rupiah Dilonggarkan Jadi 100%",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc0N5VFh1d2lPMUJ2U1k2eWpOTmFROWVYNnZtRzRMRUE2SWR1Y2FXeWVNYS1PdmFmZ1NxR1FINVJZQkpUdVk3Zm05RThfNThXODFkdVFqUFZaeVBYSm5DWm9QRnJ3bTg1TUd4RGhsRFJYSUtPaWNSOUlabXhmYk5QY0dFMkRDcGNlazdkRE5WRHUwUGRXdDlzSHpCRHN1NW9fbXNnZG9nVmdJZ0JuQkhGSG9XWlNxcUE?oc=5",
+            "source": "DDTCNews",
+            "time": "2026-12-27T01:00:00+00:00",
+            "title_zh": "印尼發布新規定，將天然資源出口收益（DHE SDA）強制轉換為印尼盾的比率放寬至百分之百",
+            "summary_zh": "印尼政府近期發布最新法規，針對自然資源出口收益（DHE SDA）的國內外匯轉換政策做出重大調整。根據新規定，相關企業的收益強制轉換為印尼盾的比率全面放寬至百分之百。這項政策旨在進一步增加國家外匯儲備，並強化印尼盾在國內市場的流通性與穩定性，以應對當前全球經濟的不確定性與匯率波動風險。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Akhir Pekan Libur Natal, Presiden Prabowo Berdiskusi dengan Akademisi Ekonomi di Hambalang",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeXhZdEwydzkyX3RTZDhwNHNQdUtUcnRoT25Hdllnd3JYZjVwc0RidHRZT2dCTEs1SGtxbjFQNzhCRkMycW1mZXVsRVlUYWdJeVJhbk9mMXhMYU01SE5Nc1FPZ1lpUTRiZTV5TkZkMXEyMVB0VklyaHJVX1dtN1RZanlkbmQ0bi1jT2FTbnBSbmllSm5GRVZwbVhEM3R3YUlENWdOVHJlSEF3aXhXNm1MWUpGQ0E3R0ZnTGdBX044eldmdkU?oc=5",
+            "source": "Kementerian Sekretariat Negara",
+            "time": "2026-12-26T13:27:48+00:00",
+            "title_zh": "普拉托夫總統於聖誕假期在漢巴朗與經濟學者進行閉門會議",
+            "summary_zh": "在聖誕節週末假期期間，印尼總統普拉托夫未曾鬆懈，特地前往位於西爪哇省漢巴朗的住所，與多位國內知名經濟學術界人士展開深度座談。雙方就當前全球通膨壓力、國家總體經濟走勢及未來財政政策方向交換意見，旨在為印尼明年的經濟成長與財政穩定尋求具體解方，確保國家經濟發展符合既定戰略目標。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Pemkot Jambi Gelar Festival Ekonomi Kreatif Akhir Tahun, Ajak Masyarakat Rayakan Pergantian Tahun dengan Aman dan Meriah",
+            "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQmNzaS1yN0dxZzZvZjV5a0UzWEE3VE5EUXBQRlp3cHh1VmNBb3ZGLWMxeFRDZmlJRnNXSmJhQWd0YXJiRU9IdGkyZk5xMEhpX1Q3WHFXazZuV1Q1ZGJfVmtsM3R6UHdUS0VwdDRQR2VITmd3Rm01ZTVoajUzaVdPUnQzR3k3NXY0RXZQOHJtU1p1MzduajAwc0ZqdlBEVm1HdnU5OTBzQUtCdHdmelNPcWtTZ0VJSGpFTHZvdHFUajFscVhXUi1pTjhmUmVieWF0RV9meUVfMHNvNGM1eEFFT0dCOVVJb3M0Wnc?oc=5",
+            "source": "Pemerintah Kota Jambi",
+            "time": "2026-12-26T14:25:54+00:00",
+            "title_zh": "占碑市政府舉辦年末創意經濟節，呼籲市民以安全熱鬧方式迎接新年",
+            "summary_zh": "印尼占碑市政府為促進地方經濟復甦，於年末舉辦盛大的創意經濟節活動。活動匯集當地中小企業的手工藝品與特色美食，吸引大量民眾前往參觀與消費。市長在會中呼籲市民在跨年慶祝期間，務必注意公共安全與秩序，共同營造一個歡樂、祥和且具在地特色的跨年氛圍，帶動地方經濟產值。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Ekonomi Indonesia 2027: Melampaui Target Pertumbuhan, Menuju Transformasi Ekonomi yang Produktif, Inklusif Dan Berkelanjutan (Bagian II – Habis)",
+            "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdmNsSUxTR0hMUnVva0xULUpQOFNvUkdHNmtfWFFEaW03bm9Gal9zTjJud2Y4ZDlFdGNQTVNqUjZnYmZoODQyLTVDNjZiUUZwcFVwYnZCemJJZTlJM2RjcXFwdnJlc09YcEpaQURacDlXYjFqMWR1TkE2b2ZJUjBZMWpkTGdCb0ZqYXZrNFRoQjR0TU5OZ1ZDN09Yd2pyZGl2eDNiRXBOeXVnU3c5Ynlid1ZBOEp0QzlrR05zX29oRTY1RkRMdGhPOGJBdnI2bDBmcnpMM2xYeXVxYW5vbFRGcHVMME5EX1JWaGJjc0dDaGFFXy00cmJvUUdLQlEzYV9oZU40?oc=5",
+            "source": "Partai NasDem",
+            "time": "2026-12-26T22:04:07+00:00",
+            "title_zh": "納斯德黨展望二〇二七年印尼經濟：超越成長目標，邁向生產、包容與永續轉型",
+            "summary_zh": "印尼政壇納斯德黨發表關於二〇二七年國家經濟發展的前瞻報告指出，印尼未來經濟有望超越既定成長目標，全面邁向具備生產力、包容性及環境永續的結構性轉型。報告強調，政府需持續推動數位化轉型與基礎建設，並縮小城鄉貧富差距，以確保經濟成長果實能真正惠及全民，提升整體國民購買力與生活水準。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Mahasiswa KKN UNAND Dibekali Strategi Optimalisasi Manfaat Tol Trans-Sumatera bagi Ekonomi Nagari",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVRpYk9lZGh5bXF3SF80SWttZTdYQ3ZpZkgtTGlrajBQR216SWEyNkgyUDNqX0ZKMzhLWjU1ekxKNXQ0TGNBazBRZzl6VXpqZ2w3MFZaOWVwemlYR1JjaVhvNU5IWW1EN1lTT2tHMmg5aEhibFVvYmVYZTNNaWxJNlZpaGtHZWtL?oc=5",
+            "source": "Universitas Andalas",
+            "time": "2026-12-26T09:26:08+00:00",
+            "title_zh": "安達拉斯大學社會服務學生學習計畫深入探討跨蘇門答臘高速公路對地方經濟的優化策略",
+            "summary_zh": "印尼安達拉斯大學（UNAND）參與大學社區服務計畫（KKN）的學生團隊，近期針對跨蘇門答臘高速公路開通後對地方村莊（Nagari）經濟帶來的影響進行深入研究。學生們向當地居民與小企業主提供具體建議，指導如何利用交通便利性拓展農產品銷售渠道與在地旅遊業，進一步最大化基礎建設帶來的經濟紅利。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Periode Nataru, Pasokan BBM di Wilayah Depok dan Bogor Terpantau Aman",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1lIbFhNS2U1M2k5anZqRUV0UjRLbkRlMVZ0SElvVWNMZVE4U1Z5M3lXbk1DWjh4V0ZZRGdsdVVGazVQVWQ3dUlVNEZVNU9INHpzaTZXVnBaekhoVHJHeC1tckNiMDVzN0NfekM5cFZiODBNOFpHYThrUGNvVmdFOTdvTE8xclNTdUZrcXd4aW9Sdi1kbjZOT0R4cHE?oc=5",
+            "source": "Badan Pengatur Hilir Minyak dan Gas Bumi",
+            "time": "2026-12-26T04:28:23+00:00",
+            "title_zh": "印尼油氣管理局：聖誕與新年期間德波及茂物地區燃料油供應保持安全穩定",
+            "summary_zh": "印尼石油與天然氣下游管制局（BPH Migas）發布最新監測報告指出，在聖誕節與新年（Nataru）假期的高峰期間，西爪哇省德波與茂物地區的車用燃油與液化石油氣供應狀況皆維持安全且充裕。當局已提前部署並加強物流監控，確保假期期間民眾出行及旅遊的能源需求不受影響，防止市場出現囤積或短缺現象。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Hadiri BEO Fest 2026, Kasmarni Apresiasi BEO Lima Tahun Menggerakkan Kreativitas dan Ekonomi Masyarakat",
+            "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNd3hfbEI0aS1EaXlidWNRTEdqWlNPYVNmbUo1bE13SW5rdVRjYlIxS2lTRmlFSjJ3R2xKZFBUVjhISVpNTThneXA0N3lyclU0OWlxNGxpOW92dURmZFFnMjhBbjFPZ2szSGxac01OeGNjSTdlMXlKdjBCWm5fNHJQVGdnRUhlT21xYmtyaC1mcVQ2MVNjUVBkRkJkWGlib01IWVhrVktUMUNrY25BcTdOS3ZhaGNVcWo5YXRlTWFNR2ptaGhpLTZOS2Ntb3ZMMHVfZlVaYU8xblotQ0d3VUdPVFB4Y0RzTlRycUh3UHVHcWZ5emZBYnhmXzY5d1JFdWRNdm53?oc=5",
+            "source": "Prokopim Pemerintah Kabupaten Bengkalis",
+            "time": "2026-12-26T15:54:33+00:00",
+            "title_zh": "朋加利斯縣長卡絲瑪妮出席二〇二六倍奧節，肯定其五年來推動在地創意與經濟的貢獻",
+            "summary_zh": "印尼廖內省朋加利斯縣長卡絲瑪妮親自出席二〇二六年倍奧節（BEO Fest）活動，並在開幕式上發表致詞。她高度肯定該節慶在過去五年中，持續激發當地青年的藝術創造力，並成功為微型企業創造商機，活絡地方經濟。縣政府未來將繼續支持這類文化與創意活動，作為推動區域經濟多元化的重要抓手。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Wagub Idah Dukung Salimahpreneur 2026 untuk Perkuat Ekonomi Keluarga",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNczEyUXZoRkx4OXdLWkxEZF9PVlpGSGNzVFozNXJXTmwyQ2hrbTloSEU1Q25YMmYwbHNzd3M1blh5emZQczJnbUYzdmdNR1hFLWc3RGg0UUZUNUdFUEdvckhwcGZZMXZiTlhXX3I3djRnLXJpVlhFblo0RDhlMFAyV2FzSWVUUTN5dFNia3VQeW9zTWpCZzVaWGFJZG10QzJQNlNVNmZmdE5tMzlHczJMTi1qWnRQZw?oc=5",
+            "source": "Pemerintah Provinsi Gorontalo",
+            "time": "2026-12-26T06:38:57+00:00",
+            "title_zh": "哥倫打洛省副省長伊達全力支持「薩利馬企業家二〇二六」計畫以鞏固家庭經濟",
+            "summary_zh": "哥倫打洛省副省長伊達公開表態，全力支持旨在扶持女性創業的「Salimahpreneur 2026」計畫。該計畫透過提供商業培訓與微型貸款管道，協助家庭主婦與女性創業者發展居家微型事業。副省長強調，強化女性在家庭經濟中的創收能力，是提升整體基層家庭購買力與對抗通膨風險的關鍵策略。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          }
+        ],
+        "宗教與節慶": [
+          {
+            "title": "Berikut Hari Besar Nasional Dan Internasional Bulan Januari 2027: 2 Kali Libur Nasional-Tanpa Cuti Bersama",
+            "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYjhiU0txdldCWEVSdnhkRnhRRE1TQVYyb1VTRjluREVLczVTYngzcl9wQVhLU0xfa2RnS3JCaXAtQ0loTS1tV2gwUHlseFd3aWNKME94cklObmVsWGhWTHZYSi1DSXU1QUpyQS05U0NRWnZ6NjhzQUVpNFd3a05jYWxDbnk0TVF1aEU0TEVUNExNWjJkeWJHQ2dUMHNfLXJYaElYdU9SNDlZbWU0anlkWkNYZ2RSQTQyeGwxalFJOHpiMGUxR2w0aG5FUWltdUd4UEp4eG52QTQ?oc=5",
+            "source": "Salam Papua",
+            "time": "2026-12-26T03:46:23+00:00",
+            "title_zh": "薩拉姆巴布亞公佈二〇二七年一月國家與國際重要節日：兩次國定假日但無聯合休假",
+            "summary_zh": "媒體《薩拉姆巴布亞》整理並公佈了二〇二七年一月份的全國及國際重要節日日程表。根據官方行事曆，該月共計有兩天官方認定的國定假日，但並未安排額外的聯合休假（Cuti Bersama）。這意味著民眾在一月份的長週末假期較少，整體休假天數維持常態，對於餐飲、旅遊與娛樂產業的假期營收高峰將帶來一定程度的限制。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Daftar Hari Libur Nasional dan Cuti Bersama 2027, di Januari Ada Berapa?",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejdMWkJNUDlENVRQanBPS0x6dkFVS096bWp0cVBmclczWEwwOEF2ME5ORjJVc2lXODM2VDVnSXlYOEppanZZblB4V0dhaHZQT3VoVndDQkwwZGdtcFdGM3ZCeDdGeFRnMXZ5Wm1iWlc1Q3dVSjRMOHJtaDlRc0F6NE1WaHV1Z09LSFNnMUNWWDJkRXZwYXJlanNVNzZqWWt1RmxJTA?oc=5",
+            "source": "probusmedia.id",
+            "time": "2026-12-26T04:03:27+00:00",
+            "title_zh": "普羅布斯媒體列出二〇二七年國定假日與聯合休假清單，統計一月份具體假期天數",
+            "summary_zh": "印尼媒體 probusmedia.id 近期詳細羅列了二〇二七全年的國定假日與聯合休假（Cuti Bersama）官方排程。報導特別針對一月份進行統計，確認該月份的假日分佈情況。對於企業與人力資源規劃而言，提早掌握這些假期資訊有助於安排年度營運、行銷檔期以及客服排班，避免因突發休假導致業務運作受到延誤。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Stok Melonjak Jelang Nataru dan Ramadan, Sewa Cold Storage Jadi Solusi Pelaku Usaha",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMzQ4alNtVW1uaGNZQnVZMzZxU0RJdHltSlUtOVRiVGJYdGtxZGZHLThmUnZvcjVmTmE0cXhQYlFnZDB5NU9XTXFaSzc2eWhyeVlyVDM5X1pPS29VZl9hN1gxcnp3cTJHRF9IaVNUdmZNQ0ZRNjRwLV9iemZPZG1TVll4VzViZkstTFY3VF9ISDVSLXBWVHYyUFplZUJncndwU2M1LXpnR3NOc2pIRkpNVW01aFllZEE0ck5z?oc=5",
+            "source": "Indragirione.com",
+            "time": "2026-12-25T17:03:00+00:00",
+            "title_zh": "年末與齋戒月前夕農產品與水果庫存暴增，冷鏈倉儲租賃成商戶熱門解決方案",
+            "summary_zh": "隨著聖誕、新年假期以及緊隨其後的伊斯蘭齋戒月即將到來，印尼市場上的甜瓜等農產品與生鮮庫存出現顯著激增。由於氣候與供應鏈需求，保鮮成為商家面臨的一大挑戰，導致商業冷藏庫（Cold Storage）的租賃需求水漲船高。這反映出節慶前夕龐大的物資儲備壓力，以及物流基礎設施在旺季面臨的高強度運轉。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "PDF Kalender 2027 Kemenag Lengkap dengan Libur Nasional dan Cuti Bersama",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWUhvMzJ1Y0RhbkZicFNrMEVVZWtuTGxSRjZCXzdPOUowZVJ1UXE3dEdYV2taRmhmNjExTFZvUzhmLUg1dkdvTnBTNE55TW5qa2xJOWN1a0Q1OWh5ZmFqVjYtLW1WM0R1cG94OVJ2QUx5Vmo3RGl4REo1Rzk1Ymc5ZnRNT2F4bEtMNWtlMjNiZXpydDVNM0ItMDFETks3SG1pZ09jV0Z4bThKOXRiZENFU3dsVzQzeXE3bXpFVA?oc=5",
+            "source": "Cahaya Kompas",
+            "time": "2026-12-26T09:47:00+00:00",
+            "title_zh": "宗教部二〇二七年完整版PDF日曆出爐，詳細標註國定假日與聯合休假",
+            "summary_zh": "印尼宗教部正式發布並提供下載二〇二七年完整版PDF日曆，內容詳細標註了全年所有的宗教節日、國定假日以及政府公告的聯合休假（Cuti Bersama）。這份官方日曆是印尼全國各行各業規劃年度行事曆的重要依據，特別是對於手遊營運團隊而言，精準掌握齋戒月、開齋節等關鍵宗教節點的日期，是提前佈局節慶行銷活動與儲值促銷的基礎。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Niat Ganti Puasa Ramadan Lengkap Bacaan Arab, Latin dan Tata Caranya",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU3FybXpZeFZfMTViRmRQd3o5cW9kcWxiZUROSGRwekNRNUZfREs5SkxldF9uM0RwX19BVnZrdDM0RWpwTnV3OXBmX0ljSDktbnluMTlncmZjdExXbWZmNVBJOElGeEl4QVlTY01fV0xWb0Y1QmlNbDBabF9uMUpGOVV6cGN1cTh1UWZWV1N6aFNTdzRtSmVJMzg3dmVvTFlOMEpLT2lxWEs3bjRpUVNndHBEN0tKeXhS0gG-AUFVX3lxTFBTYk8xSGtMUDE0VFNaUjZCMUpkU3FJMFVoRVowcjAwRmFYSTFIdVpBLVlaeHZxdGRwbUM2SWZyVWpJdlBaMFM2bmdpdFdFUmJJXy1tRWh5aGNPbldjNFpxd0VKam1TS2J6bDYtOGdxNVI2dkFJcjFPMEZydWw0M0VYeVRxWGlyYlpoa05RbENDc21NME9NOExUX2hSZDdzM1pCUG5FYlNnQ240SGt6cDR3WlZ3SmZtLVJrQzloZ2c?oc=5",
+            "source": "detikcom",
+            "time": "2026-12-26T14:33:30+00:00",
+            "title_zh": "印尼國民網媒詳細教學齋戒月補齋（Qada）的意圖念法、阿拉伯文拉丁轉寫及完整步驟",
+            "summary_zh": "隨著穆斯林重要曆法推進，各大媒體如detikcom開始密集刊登關於齋戒月補齋（Qada Ramadan）的宗教指導文章。內容詳細列出補齋的阿拉伯文意圖、拉丁文轉寫讀音以及具體的執行規範與注意事項。這類宗教與生活資訊在齋戒月前夕往往引發穆斯林社群的高度關注與轉發，象徵著整體社會心理開始進入為期數月的宗教準備期。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Tanggal Merah Januari 2027: Libur Nasional-Cuti Bersama Resmi SKB 3 Menteri",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGdYMFdJdDdNN2YwTXBtQWx2cklmOUpOOTRJazF5OVZuVl8xNm1qN2EzTmNDSnh2SXpnMjlsVzFDZmRFakw5TTJ3MmNjUFI4bFZXeUV4SlpMX19lclVicWhrR1dqM0hDNnkwRzlYVS1IYmo0VWdUdnU3RHgyTmVSNndZLVpiN3ZmYzBlNGRfQlEyZFZTN3BPMWVfaF8wNk1aRUdITTgwTlEyRnZQQkhyTGFFb1p1ejV1cU9OT1Jhc0bSAcYBQVVfeXFMTnNVc3pHM1NXQ2V5bWJqSEV0ZkRqQndwWExzWTJ6OTE2dXBMN0hHVzd6UmEtQS1aUXNEeUNuOG94bnZJa1dfcUs1SUNGSklaRTZuMWx4VTQ2ZEk3VW0tcFBlRFAyal9kMnFTYnhhUGFxajQ1cnVreVpYU0pnTVBLWUJSOThXWUNsMjVHNmRQMy1YRWxVb0ZiMkJsMzZsMlpDLWRWRFJUMExFX05CZ1AxeWxUeFZxQU9fV19nUTdFeGZIa2R1WDln?oc=5",
+            "source": "detikcom",
+            "time": "2026-12-25T23:00:00+00:00",
+            "title_zh": "印尼三部會聯合公佈二〇二七年一月紅字日曆：依據三部長聯合法令確立國定與聯休",
+            "summary_zh": "印尼政府透過宗教部、人力部及行政改革與官僚改革部三方部長聯合法令（SKB 3 Menteri），正式公告二〇二七年一月份的紅字國定假日與聯合休假安排。此項官方公告為全國勞工與企業提供明確的放假依據，有助於民眾提前規劃年度休假與家庭活動，同時也是零售、電商與數位娛樂產業評估假期流量與玩家在線時段的重要參考指標。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Jumlah Penumpang Nataru di Bandara Samarinda Turun, Diduga Geser ke Lebaran",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnM5TmZDdUtpTS1fMF9uQVVva2ctOTdUMzZjYklYcDlBYVVnekR6NHl0WTdMVFRZREFwSk1iTTVYYXp5NGVmcXhBVUlGMTVBRXRvUWZOOENXc19TYzEyWmt2YnRFRndfZ29xRXE1M2Jab3l0ZFhWR2Z3c3RlTElIcUFLcG9tWFdaeElobjQ4cmRIRjN1NVRSdUgtMzdFZDZ2M1lsdkdKZHpLQXo2Y2V0dC15YXNhWmVrcHp1c1FXX0VfUdIBxwFBVV95cUxNNkkzN0ZSQmRFYmhSQklmTmlleEJfYVBjN0drQjNaTXJnckprWGItd1ByM3RsV1lqY1hTMktudnNNd1hvN0E5SVA0OEtpV0c0Tm1qRVJpcWpNMHBoMHhUVl9aMi1rM2loNmpjT2o4Y2RMVzNxV01jSHFLMV9rUlU1aGgzdWloc0Y4S1ZqbDVLeGhkTG1aTmF5a2ctMm9pWTh0RE1QRjBNOC1VNFpjc0lSYjJJU1lGWVJUU1JRcVJCeVhicEE4RWU0?oc=5",
+            "source": "detikcom",
+            "time": "2026-12-26T04:50:34+00:00",
+            "title_zh": "薩馬林達機場聖誕新年假期旅客量下降，官方推測人潮可能轉移至開齋節檔期",
+            "summary_zh": "東加里曼丹省薩馬林達機場統計顯示，今年聖誕與新年（Nataru）假期的進出港旅客總數較往年出現下滑。機場管理方分析認為，這並非整體經濟衰退所致，而是因為今年的節日假期分布及民眾消費預算調整，導致許多返鄉與旅遊人潮選擇保留實力，將長途旅行與消費高峰延後至隨後的開齋節（Lebaran）檔期。",
+            "impact_zh": "這反映出印尼玩家在長假期間的預算分配正在轉移。聖誕跨年檔期若非熱門吸金期，營運重心應預留並集中火力在隨後的開齋節（Lebaran），屆時「超級戶」與大眾玩家的儲值與在線時段將迎來爆發。",
+            "priority": "medium",
+            "important": false
+          },
+          {
+            "title": "4 Film Ardit Erwandha yang Tayang saat Lebaran, Langganan Nih!",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0VZRDd5ekw0cnlPN05UUlI4aDRoZHVRUFk1MDlOTWhnT2JNejdLSGdkOFN4YzdQaEpyTDRCN1A0X3RzVy0wU3k0S0p6YVZyM2p2MTNFUG5nQldyd2NWeEM0SUpRYjJWajM2aFpTalpLXzRIZm80YWsxRXhxMG5KdFNIeE9mUklUb2tGS050MVFuZGxDa19kUGx5NFdmZnAzWk82bNIBqgFBVV95cUxQUEgtTXZCeDhzZmpwQTdyMjF0cXpLR1g0Y2dFUWxTeXFPNk1kbFVsLWFSTy1PSHpZZlNXRzMwdkZSR3VtdkJWbTdIZHZoM05MdWQxMFRadVcyb1dJMkR1ajhqRUIxYy1mUEFUR20zaUJJWlRYOUdPeS1vNnplNFJ3dFNLRi1zWkN6cXpOZjc3Y1VVazItemZ5c0VGT1ZOYy1nZlhYUzE3cXE0UQ?oc=5",
+            "source": "IDN Times",
+            "time": "2026-12-26T06:49:48+00:00",
+            "title_zh": "IDN Times盤點四部將於開齋節檔期上映的阿迪特·埃爾萬達喜劇電影，堪稱檔期常客",
+            "summary_zh": "印尼知名媒體 IDN Times 近期盤點了喜劇演員兼演員阿迪特·埃爾萬達（Ardit Erwandha）將在開齋節（Lebaran）黃金檔期上映的四部最新電影作品。這類喜劇與家庭溫馨題材的影視作品每逢開齋節總能吸引大量人潮走進電影院。這顯示出開齋節不僅是宗教節日，更是印尼本土娛樂與文化消費的絕對高峰期，各大娛樂產業皆積極卡位此一黃金檔期。",
+            "impact_zh": "這印證了開齋節（Lebaran）是印尼民眾高度集中進行娛樂消費的黃金期。手遊產品在此時應大量推出結合節慶元素的行銷素材與儲值回饋，搶佔玩家的娛樂預算與注意力。",
+            "priority": "medium",
+            "important": false
+          }
+        ],
+        "法規政策": [
+          {
+            "title": "Kemkomdigi Perluas Pemberantasan Judi Online hingga Penelusuran Aliran Dana",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVDJ2ZlhBQ052TG9seGYyWEtYYU1Lbjl6a21TanVfSUtmV2k1RjNkNWlCdGMyUHkyOUd0V0VJTDJzRXUtVG82NDRmUzBqSVVCclV2QnR3dVctUDZnNHVQeUNiZGhOcUlHcTBOM1dFLWVGalpFLVROWF9wX2JSM1lUdmpvdE1IYTFJcGtfZExVY2FiQmNVVE1mS2JwZWhVV3V4SzdwdWtHY2NMb2c?oc=5",
+            "source": "MOST 1058",
+            "time": "2026-12-26T23:44:13+00:00",
+            "title_zh": "印尼通訊與數位部進一步擴大打擊網路賭博力道，全面追查非法金流走向",
+            "summary_zh": "印尼通訊與數位部（Kemkomdigi）持續加大對網路賭博（Judi Online）的掃蕩力度，並宣布將打擊範圍從表面網站擴大至深層的金流追蹤。當局正與金融監管機構及大型電子支付業者密切合作，透過大數據分析徹底清查幕後的資金洗錢管道與非法金流網絡。此舉旨在斷絕網賭產業的經濟命脈，展現政府徹底淨化數位生態系的決心。",
+            "impact_zh": "這是直接衝擊博弈手遊金流與營運的重大利空訊號。KOMINFO 與金融機構聯手追查金流，意味著非正規的第三方支付與代儲管道風險劇增，DANA、OVO 等主流錢包對高風險遊戲的審查將更嚴格，團隊必須確保金流管道合規，防範金流遭到凍結。",
+            "priority": "high",
+            "important": true
+          },
+          {
+            "title": "Penyebab OJK Sanksi Sekuritas Terkait Transaksi Saham DSSA - Bisnis.com",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWE5kNlR3RmJtekVoRzRrMTktT3poM3c1VnBmRk12X0N0c1BrNmxpNjFUeFd0M3pQUmxyX2I0SUk2TDBqQkNlYXJMdFo4eW83dk9KUnB0MEt5UDZYOUxGRjNGVHotMWpPdWdMMXl0ZHV6WWNkeFYwN3RuMU9oYkQzclpXTWlzbGo5OWVERXM5NGVXclFJUjFteVpYN0tXOC1qSmM3QjA3djFpQ3VG?oc=5",
+            "source": "Market",
+            "time": "2026-12-26T22:23:35+00:00",
+            "title_zh": "印尼金融服務管理局針對 DSSA 股票交易相關證券商祭出懲處的背後原因剖析",
+            "summary_zh": "印尼金融服務管理局（OJK）近日對涉及多起異常股票交易的特定證券商採取了正式懲處措施。財經媒體深入剖析此次裁罰背後的原因，指出監管機關正在嚴厲打擊市場操縱、內線交易及違規信披等行為。OJK 此舉旨在維護印尼資本市場的公平性與透明度，保障廣大散戶投資人的合法權益，並防範金融市場出現系統性風險。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Polda Metro Jaya Tuntaskan 788 Kasus Siber dan Blokir 274 Situs Judi Online",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeExWSU9oUW5JalNwbXJsLUxrWjgzcFNVNjhOOWhwVXVXeXZiNDFTVzEzN3k5a0x3WmpGdkotcExhb2tCTE9yWmhrLWgxREF5Z3pNOFcyN2pncUxlUW5KTThjd1EtZkwzejV2dVY5RkRSMEx3RGlGZHMwS0Z3enZmYWtXQWlVS2FRNzQ4ejA3QmljanhqYTEyb2M2NEo1NXRmMzFXc09aYU9xbUdfbW4wZmhfMEJGcXM?oc=5",
+            "source": "Tribratanews",
+            "time": "2026-12-25T21:30:31+00:00",
+            "title_zh": "雅加達都會區警察局破獲七百八十八起網路犯罪案件，並封鎖兩百七十四個網賭網站",
+            "summary_zh": "印尼雅加達都會區警察局（Polda Metro Jaya）召開年度治安成果發表會，宣布在打擊網路犯罪方面取得重大進展。警方在過去一段時間內成功偵破七百八十八起各類網安犯罪案件，並配合中央部會主動封鎖了兩百七十四個涉嫌違法的網路賭博網站。警方強調，未來將繼續利用數位鑑識技術，嚴厲打擊各類隱蔽性極高的網路黑產與詐騙集團。",
+            "impact_zh": "警方持續高壓掃蕩網賭與封鎖非法網域，直接增加線上賭場類手遊的營運風險。牌類與賭場機台產品必須時刻注意包裝與合規性，避免被誤傷封鎖，同時需評估玩家因恐慌心理對儲值意願造成的短期觀望影響。",
+            "priority": "high",
+            "important": true
+          },
+          {
+            "title": "Peristiwa Besar Pasar Modal 2026, 5 Petinggi BEI-OJK Mundur Serentak",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNWU3RjItWjJOOVlQQzVEcjZDcUYxV2lXMjZ2UUM0ckY1NDRUdkRVcFBQYW92TE1uR2k5QWE0cGFhUjF0Zk02dk5ncDB3QUpYZlRsMVN3ZXhNMEVVdDlTRU9lUmFCVGFnRVZScEJjMDVZczRKRVYtY1RQcUZxVmZBTDJHeU9UUmluT3FVbWJQdEd5N2M4c21SaDQ4dGZhMy1NTlNQdDFkN0RyU3dwdjR4M0pqY3V5XzVWUFoxbndSc0hkUThiMFNPeNIBzgFBVV95cUxPUWRhbV9tVWFRUkNUOUdDalB0YlZrSDd0d2FfaV9ZcFkxMFVwR3I5LXRiaV9sZklNOFNRQ3RxWktTbkdzYjFSNEY0b1pwdXZJdDJHZ0dfQXY1UUJfUU96cXkwb01tWXRrSzJCN2pTQ0JFbllYUlhIc1hwNHlaeHQwT2ZuNS1MNUNqbVZpNlpkaFhGSWhwTWZtMzd6S3hENFoyR1VQaHVUci1MUlprM2ROdEtESHVidUEyWHkzcm5NWTh0dTlPOVBNM1pOSXd3Zw?oc=5",
+            "source": "CNBC Indonesia",
+            "time": "2026-12-26T09:00:01+00:00",
+            "title_zh": "二〇二六年印尼資本市場震撼彈：證交所與金融管理局五名高層集體請辭",
+            "summary_zh": "印尼資本市場在二〇二六年年底發生重大高層人事地震，印尼證券交易所（BEI）與金融服務管理局（OJK）共有五名核心高階主管宣布集體請辭。這起突發事件在金融界引發軒然大波，外界紛紛猜測辭職背後涉及監管政策分歧、市場壓力或內部治理改革的衝突。這項人事變動可能對印尼未來金融監管政策的延續性與市場信心帶來短期波動。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "OJK Terbitkan Izin Usaha Marein Reasuransi Syariah",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93dmZtY05TMmtTZG1LV1hSdDlGamxBay1uc2dqM3VPZEtQMDNkekVlM215aExubzV6eV85TkUzVGpaNksxQzFkMXR0UEhGX01lY1RRY1RJNFJwTHBsaUxFeW5QMjY?oc=5",
+            "source": "cwibc.co.id",
+            "time": "2026-12-27T00:32:51+00:00",
+            "title_zh": "印尼金融服務管理局正式核發營業執照給瑪麗恩伊斯蘭再保險公司",
+            "summary_zh": "印尼金融服務管理局（OJK）官方發布公告，正式向瑪麗恩伊斯蘭再保險公司（Marein Reasuransi Syariah）核發合法的商業營運許可證。這標誌著印尼伊斯蘭金融與保險市場持續擴容，迎來更多符合伊斯蘭教法（Sharia）規範的專業機構。OJK 強調，所有新設立的金融機構皆須嚴格遵守合規標準，以促進伊斯蘭金融體系的穩健發展與風險防範。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "OJK Tutup Dua BPR di Sukoharjo dan Bandung, Simak Nasib Nasabah",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0h0MFhQcFdKcmpxRUpRRU5NMzdwSWRPaXl2ZU1fbmZJcmpNZnpNUGJvZzZxRFBMM0d5UDJ0SlhHY1Rxekd2QnFLRldzU3BhTDVKNnhiMTBoM0h4aUZfR1JSMjk5ZWUyd2Z5Y2IyQWRfbThGb2ExNE51LUVVRGd0SW45RGJhTXZvd2VfQjJMZHlTQXFNc29TQVcwOGZabkNtWlQ2TA?oc=5",
+            "source": "Harianjogja.com",
+            "time": "2026-12-26T16:07:30+00:00",
+            "title_zh": "印尼金融服務管理局勒令關閉蘇加哈佐與萬隆兩家鄉村銀行，儲戶權益引發關注",
+            "summary_zh": "印尼金融服務管理局（OJK）基於財務惡化與經營違規，正式宣布撤銷位於中爪哇蘇加哈佐（Sukoharjo）與西爪哇萬隆（Bandung）兩家鄉村信用銀行（BPR）的營業執照並予以關閉。OJK 與印尼存款保險公司（LPS）正合作處理後續的存款理賠與善後事宜，以確保受影響的小額儲戶合法權益不受侵害，並維護整體地方金融體系的穩定。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "OJK Temukan Adanya Tindakan Perilaku Agen yang Lakukan Praktik Twisting",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2lBOHV5aG1xOS1hb1ZtQVNXWUZqMkdqVG9hMmJGZjBSSUc5RHRGaEtEWWgxU3dPX21VdWtDNHEzeFJiYnZVSmZVXzlsR1ZrRDhxaTdMVGhGazZiSzJRYWNlM015c3BBMndNenY2WWhpa2RxTVVSN0pqQmlfV2ZQRTk3UDc2VTZhc0xGM01iRTd0N1lvSXd5VUM5WUoxNVlNQ2FKdk9TcVRFQdIBowFBVV95cUxNQW8wUmNZQVZIRExsMVFCWnhsYXNPdjdXNUp1V0sydEN2TDRUWlBpMjVwRFZKR3Y4NFl4dUE3Z3hWSzRtTzZyLWlTQWZvRk9sdGdyTmRSVUY3SXFVNWpoQk1RYndnSk1MRC15SzJJVnRXTVRFU2NvN3hPeWVnajJkQXRQMnBhVENKM3VTcFUtYTdkZW9TWWNZMjZXRzJSWm84NzM4?oc=5",
+            "source": "kontan.co.id",
+            "time": "2026-12-26T13:48:43+00:00",
+            "title_zh": "印尼金融服務管理局查獲並通報保險從業人員涉及「扭曲銷售」等違規不當行為",
+            "summary_zh": "印尼金融服務管理局（OJK）在日常市場監管中發現，部分保險代理人在推銷過程中涉及惡意勸誘客戶解約舊保單以購買新保單的「Twisting（扭曲銷售）」違規行為。OJK 已針對此類破壞市場秩序與消費者權益的行為展開調查，並將對涉案機構與個人進行懲處。這凸顯出 OJK 對各類金融與類金融服務從業人員行為規範的監管正日益嚴格。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Cegah Judi Online dan Penipuan Digital, Bhabinkamtibmas Polsek Pasawahan Edukasi Warga",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcDZHOXI5SDdwWU9lMTdxUGJTY3RkY2J3MXZRZUxhTWUxWHlVbVVOOHJzbExGZWY4ZDJQbXo0WEhnSW9lQnR3VDFkQ0JwSWVWckpoM2xFNkZvS25fM0ozUFlicUNidkQyMnIxQndYM1lmckpsRC1ZTGsyRlA3cTdydk94UlhyYkZaSnoxc0tJSkJoY3JrOTF4TUUybW1CckkyNkphUWJBVWFXaDJlX3Y2QWtMWnhHOXA2TUQ2c2VzNlM5NHhJc0pnSVJQblZyaVRkbTMyRmRVVmZqYzhmYk9JQ283emg?oc=5",
+            "source": "Tribratanews Polres Purwakarta",
+            "time": "2026-12-26T00:52:00+00:00",
+            "title_zh": "普哇加達警局巴沙瓦漢分局警員深入社區，向居民宣導防範網路賭博與數位詐騙",
+            "summary_zh": "為了遏止基層民眾深陷網路黑產，印尼普哇加達警局（Polres Purwakarta）派駐社區的警員（Bhabinkamtibmas）近期主動走入基層村落，向居民舉辦防範網路賭博與數位詐騙的教育宣導活動。警方透過真實案例剖析網賭的危害與財務陷阱，提醒民眾切勿輕信網路致富謊言。此類基層宣導顯示印尼警方正在從宣導與防範雙管齊下，打擊網賭生存空間。",
+            "impact_zh": "政府與基層警力對網賭的宣導力度加大，會直接提升印尼大眾對線上娛樂城與博弈遊戲的戒心。行銷獲客時需更加謹慎，避免過度擦邊，以免引發基層社會反彈或被舉報。",
+            "priority": "medium",
+            "important": false
+          }
+        ],
+        "行動支付": [
+          {
+            "title": "Bukan Rp5 Miliar, Rata-Rata Dana Desa 2027 Ternyata Hanya Segini Besarannya",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLUFudWs1VXZNN3dyc1QwU2ItWXo2clJvQTRZY2wzcW96V0dPT0Fic3d2SmJnQ1F3aVlVdG1iaHFFRW5YZzRGTjJ5V3Z2QWxxR1lMN1VjYXlrVVdZQXhNN3UtTDdEaHlLUllqaFVZY29hX0pfYmotZjZOeDg3dWQtMC1ERWZyWEQ2SUlhWV96eXFQMzFMNzZXa0laaDd5NXpCMC1jSmJlUUVEem1pT2FIem1oUFc?oc=5",
+            "source": "https://krandegan.id/",
+            "time": "2026-12-26T00:45:16+00:00",
+            "title_zh": "村莊資金實額曝光：二〇二七年平均村莊發展資金並未達到高達五億印尼盾規模",
+            "summary_zh": "針對坊間流傳關於二〇二七年印尼村莊基金（Dana Desa）規模高達五十億印尼盾的傳聞，地方媒體進行深入查證與澄清，指出實際平均發放金額並未達到該數字，實際規模遠低於傳言。這項澄清有助於消除基層村里長與民眾對財政預算的過度期待，並確保地方政府在基礎設施建設與扶貧資金的分配上能回歸實際的財務規劃。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Coinbase Diretas, Hacker Curi Dana Perusahaan dalam Bentuk Kripto",
+            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeTR6VlUwNHU3aGNhaDFfeUt4blFnY2JaY2sxeGdlOWQ3WVlXOEd2M0tfMko1dTZsb0taY21UeUZzeEpQd1VzX3ZtM0VZQmQwS1otaEpMelRaMUt4eVVadElyLVNqNEFFaWJ2YVVJOTZjakVUeUhDUzdHR2lqMXAzcWdQOUpjMFlsQlZWa1diYXZWYjRDcUZFT255R3VNd2pWUTFOSkc0ckEwTUNnaFZjSkNFUDdBWjdtV2RGUVYwSksyTUZ5b2pFblJEWTF4bFo4YlVJ?oc=5",
+            "source": "Kompas.com",
+            "time": "2026-12-27T01:46:00+00:00",
+            "title_zh": "加密貨幣交易所 Coinbase 驚傳遭到駭客入侵，大量公司資產遭到竊取",
+            "summary_zh": "知名加密貨幣交易所 Coinbase 證實其系統遭到駭客入侵，引發國際金融市場高度關注。據了解，攻擊者利用安全漏洞竊取了部分公司持有的加密貨幣資產。Coinbase 官方目前已緊急啟動資安應變機制，修復漏洞並與執法機關合作追查資產流向，同時向用戶保證客戶資產安全未受直接波及，但此事件再度敲響了數位資產與金流安全的警鐘。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Gelombang Dana Triliunan di Saham ADRO",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEWF9qNEJvM2QxUl8xR1cxMXppTEtFa01NSzRTMGQ4T2psUUtMbkQ4cVFXWWgydEw1VVdha2p4QTlCbTRoazBMYjlhRWN1d0Njb0VBM1E5NHJRZlhDVXh6SmhqNmtUZFEtRXpwSW13M29DaVEtSjJ1anBmSjA?oc=5",
+            "source": "investor.id",
+            "time": "2026-12-26T23:01:00+00:00",
+            "title_zh": "印尼股市迎來兆盾資金浪潮，ADRO 股票成為市場焦點與資金追捧對象",
+            "summary_zh": "印尼資本市場近期出現規模龐大的資金流動浪潮，其中能源巨頭 ADRO 的股票成為市場交投最熱絡的焦點。大批國內外機構與法人資金湧入該檔股票，推動成交量與股價大幅波動。這波兆盾級別的資金移動反映出印尼大宗商品板塊依然吸引資金駐留，同時也帶動整體印尼股市的活絡氣氛。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "GALERI FOTO | Jangan Hanya Menghimpun Dana, Zakiyuddin Harahap Minta Masjid di Medan Jadi Tempat Berbagi",
+            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWlp2T2x1RmdIUTgxR1ZmLVFNd3lraF82V2RWaHdyMWd6Vjkxb0g0dHo1WGw5VF8yN08wWkFkMVZCcE4tUGh3QUYzUWJoSXZ4U1FhcVhJN2U3aTYtUVVhYm9HMjYxRnM3ZnlFeEpHNDdfcGNERXBkS2JJYVc4ZlQyVF83cXZZWDdmWTNxakt3Vm9TLUh3bTlrV1YxZ1VneXlDM2t5WHZjM0pOdTRFZUxLVFBKVFFJLTA5Tm9BbUtYbUc3RWRLRXVBNWNJaUUyMk8zMnlEajdBTDdQbWs?oc=5",
+            "source": ".:: Pemko Medan ::.",
+            "time": "2026-12-26T07:36:22+00:00",
+            "title_zh": "棉蘭副市長札基尤丁呼籲當地清真寺不僅要聚集資金，更應成為扶弱濟困的分享場所",
+            "summary_zh": "印尼棉蘭副市長札基尤丁（Zakiyuddin Harahap）在出席公開活動時發表談話，呼籲棉蘭市的各大清真寺不能僅止於被動地收集天課與慈善捐款（Dana Zakat），更應該積極發揮社會功能，轉化為實際幫助貧困弱勢群體的分享與救助中心。此舉旨在透過宗教場所的網絡，進一步強化基層社會的安全網，緩解都市貧困人口的生活壓力。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Binance Kebobolan Setahun, Kunci Dana Institusi Terbuka",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3JISUdhbTlqV1V5LUZGdnprSnF1a2JQTTBIMGVQbDhzdUk1VHZWYkFXa2xBR3U5UUtWaHAyX3R6X2ZPdUVwSXRvWnA1WmU2ZFlDM2JYbEN4dXFRRFdXN0kxbWFiYTMzYnNsOWxnNGhSblhLdGdGN2d3Qk9UdzJQeWgyUHNNcTVHRFA2dkYxYldlRU1ncFhUR1VNMXlTQQ?oc=5",
+            "source": "Nanovest",
+            "time": "2026-12-26T19:25:39+00:00",
+            "title_zh": "奈諾維斯特報導：幣安遭黑客入侵滿週年，機構級數位資產安全防護鑰匙再度外洩",
+            "summary_zh": "印尼加密投資平台 Nanovest 報導指出，全球最大加密交易所幣安（Binance）過去遭受黑客攻擊事件滿週年之際，相關的安全漏洞與機構級數位資產託管鑰匙外洩風波再度引發業界議論。這起事件凸顯出區塊鏈與數位資產在機構級託管上面臨的高風險，也促使印尼本土虛擬資產監管機構對加密貨幣與數位金流平台的安全性提出更嚴格的審查要求。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Bursa Kripto Coinbase Dibobol Hacker, Dana Perusahaan Raib",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTVRBa3hxbERuRkNNSFVQUnpjdlpvQ2hKRzFMTF8zd3BZaWd6UXVhd3ZlZDZncmwtdlR0ald4YmxndnZFYkczVGdvRldhWWEzdGtsQ3NkM21yTWF5dXJQWmw0VlVNaXNaLXFiX0FFWjZ0OFN1ZzlzVy1LRDFJdk5XYktaNHV0ZldxY3NORElYYXkwcl9QTVhnTDUxZm1DUdIBkAFBVV95cUxOdTJNWWFnT1YxbUlfc21SMUVrTGhkaG0zZHczU1NkSWo4ZndOcEdqMEJkWmFfSGFsb1ozUDI4UnV4bFBrbEJVYlhCaFJfRHA1MlVlX3dxZE9uNEUzZ1hOb19WQTExUWRZUF9aYTJEcG9jQTdraUJQNmt5X0lYclQxS3NJM2M1NGlwQVRHRWdYLVA?oc=5",
+            "source": "kontan.co.id",
+            "time": "2026-12-26T23:38:06+00:00",
+            "title_zh": "財經媒體報導加密貨幣交易所 Coinbase 遭受黑客攻擊，大量企業儲備資金蒸發",
+            "summary_zh": "印尼財經媒體 kontan.co.id 引述國際消息指出，美國加密貨幣交易所巨頭 Coinbase 遭到駭客組織突破防線，導致公司儲備資金遭到非法轉移。這起重大的資安漏洞事件不僅造成 Coinbase 的財務損失，也讓全球投資人對中心化加密資產託管的安全性產生疑慮。印尼國內的金融與數位資產觀察家正密切關注此事件後續對加密市場信任度的衝擊。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Kemkomdigi Perluas Pemberantasan Judi Online hingga Penelusuran Aliran Dana",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVDJ2ZlhBQ052TG9seGYyWEtYYU1Lbjl6a21TanVfSUtmV2k1RjNkNWlCdGMyUHkyOUd0V0VJTDJzRXUtVG82NDRmUzBqSVVCclV2QnR3dVctUDZnNHVQeUNiZGhOcUlHcTBOM1dFLWVGalpFLVROWF9wX2JSM1lUdmpvdE1IYTFJcGtfZExVY2FiQmNVVE1mS2JwZWhVV3V4SzdwdWtHY2NMb2c?oc=5",
+            "source": "MOST 1058",
+            "time": "2026-12-26T23:44:13+00:00",
+            "title_zh": "印尼數位通訊部持續擴大打擊網路賭博，全面加強深層地下金流追查",
+            "summary_zh": "印尼通訊與數位部（Kemkomdigi）重申其根除網路賭博的堅定立場，並宣布將打擊行動升級，重點轉向追查幕後的地下金流與洗錢網絡。當局正聯合金融情報機構（PPATK）與各大數位支付平台，對涉嫌支持網賭的異常帳戶進行鎖定與清查。此項跨部會聯合行動旨在徹底切斷非法網路賭博的營運命脈，維護印尼數位經濟的健康發展。",
+            "impact_zh": "這是針對博弈手遊金流的強烈結構性警告。政府持續擴大金流追查，意味著任何透過灰色通路或非正規錢包的儲值行為隨時會被攔截，產品必須確保與正規本地支付（DANA、OVO等）保持合規對接，並防範代儲商遭到清查。",
+            "priority": "high",
+            "important": true
+          },
+          {
+            "title": "Front Mahasiswa Meeuwodide Kirim Dana Hasil Penggalangan, Wujud Solidaritas",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0ZXXzBvck5wNXctcklHR1JfeDdoLTRfdlVDSUpGcWJWbVF3cGFqWU03WXlVQjdwVWdzWV84TGloWmJrbVdhQ09nUWIzS3BES053RFdBMmNJUDFYVDAzRk9GTGY4WmRfX2k1TENPcmkyV3VCQlRLN0pNeHVLalJ1RkJNLXZfYldwRHpUbm9fb3hSWjhKZm1raTdwOU5Jb0xWMjd4NjJkTXVKR0NjaGc?oc=5",
+            "source": "Suara Papua",
+            "time": "2026-12-26T08:15:03+00:00",
+            "title_zh": "米烏沃迪德學生陣線匯集並寄送募款資金，展現印尼青年社群的團結互助精神",
+            "summary_zh": "印尼米烏沃迪德學生陣線（Front Mahasiswa Meeuwodide）展現青年社群的凝聚力，成功完成一項大型的民間募款活動，並將匯集而得的愛心資金正式寄送至需要援助的地區。這項行動體現了印尼民間傳統的「Gotong Royong（互助合作）」精神，青年學生透過實際行動關懷弱勢，獲得當地社會的廣泛讚譽與肯定。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          }
+        ],
+        "電信網路": [],
+        "遊戲產業": [],
+        "流行文化": [
+          {
+            "title": "Polsek Cilincing Fasilitasi Restorative Justice Kasus Penganiayaan yang Viral di Instagram Berakhir Damai",
+            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTHFfbC1TMmtrQjJKZi1lSXMyaU9NRTd6WEd3OVF3N0pFcVQyVmpQMXoteHE1MVllZGw0MU5EMmRSbzBNVmVtOXdwYUxyNzM2ako3OW1rM0hoNkxxZl9mejJHVXJHdS12UjJ6TGI0NzFxX2tUNERab3VwaWJVY1E2TjNYRzdKeDRIQWJJdUlmLVRCdFQ4U0NLOU53Y2lNMWZ4MEVhQWFMT1dtOWZjeTdfWnRIQzVLNFQtQ053OE9YODh6S1lpckxka1dIQmNEVlBLMW9nWmNNSXdaZnM2emFVNkNRTFNJNXk3WEdhdERuanI?oc=5",
+            "source": "Media Budaya Indonesia",
+            "time": "2026-12-26T13:22:00+00:00",
+            "title_zh": "芝令京警局成功促成一起在社群平台爆紅的傷害案透過修復式司法達成和解",
+            "summary_zh": "雅加達芝令京（Cilincing）警察局成功運用「修復式司法（Restorative Justice）」機制，妥善處理了一起在 Instagram 等社群平台上引發廣泛關注與病毒式傳播的暴力傷害糾紛。在警方的主持與調解下，涉案雙方最終達成和解協議，並公開簽署和平文件。此舉不僅化解了社會對立，也展現了印尼基層執法單位善用社群熱點並以柔性手法維護社會秩序的能力。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Viral pada 2026: Kimpul Bukan Berasal dari Indonesia, Bisa Tebak dari Mana?",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaW9WdEUtUW9lMklHVy1XdkVCbDNxX3ZTUng3NlFnZ0lzVE04bUhfQVktNUV1ZWFTczlmQm9SSHgtSFVwVnlISDZvblFJeVNNUnF0MHFhS3c2QlNmTjhzUWIwa0pKWHNJcFh6dGJTclQ2MHpuSDRiQWZIRms4cTlUdDVtR2hLdV9neFRLcmpiYlpic3lmaVlWZzRUNU13VUxiQm44bnBXaDdFYXUyMHhicnFOdF9GbExITm1z0gHAAUFVX3lxTE1hTE1sM0ViR195TGhwWENDSy1weDJhX250RkpSa3pnT0FpUGE0TE1sV2xCRDRJREJGbHduRG9POFBidVpabmZvbTJjcWNVNmprbzFSazZDRWx5MHFjdE5uTWgyM2M2NkhJWTFiM1JneFQ0NjBOUmU1SmlqZ1o0UUR2RXg2X3lTWHhRNmVMSGJwSjQwV2IxTDNuYzRwR253NnctTmU4YWpBaFd2MEdVN2l4WG5pZEZCeHVFZ1VXRTF5Tg?oc=5",
+            "source": "detikcom",
+            "time": "2026-12-26T11:00:00+00:00",
+            "title_zh": "二〇二六年網路熱議話題：翼豆（Kumpul）其實並非印尼原生植物，你知道它來自哪裡嗎？",
+            "summary_zh": "印尼網路社群在二〇二六年掀起一陣關於日常植物身世的熱烈討論，其中名為「Kumpul（翼豆/特定本土作物）」的常見植物被揭露其實並非印尼原生種，而是透過歷史貿易引入。這類充滿知識性與趣味性的冷知識在 TikTok 與各大社群平台上引發大量轉發與猜謎熱潮，成為年度網路迷因與大眾茶餘飯後的熱門談資。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Terpopuler: Duel Innova Zenix vs Reborn, Peristiwa Otomotif Viral 2026, hingga Atap Bocor XPeng X9",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLTJaLWRjRFZQZDExRk5vTlh3NHhUM0JYRUNMQ1VPYVNSTnBLVnpSSlhsT2t0ODZIci0tNU1KSVhZWkpXdlA3TlpUZHlPTGxHWXd1V1ItMDRKMUQ0aERtbnJKNGF1WFBSSHgtRHZieGxpY1ZDQ2JkTThXLW9BQXEtWGx5T3NhazVOQnlvckxIXzRubzhUSlo2OVNBUXk0OUFTeFk2cW9pcmRScmoyNG5odC1tek5sNURPZnREa1VXa180dlZZUWEyVmZOZGRGS2dP0gHWAUFVX3lxTFAwc0gtUEt0TVVfalZLUm1rN3BuVGtxdEdSMmVhTFRaTnhFZ3A4a1pEUFllR2tzcUJhbVF1SEdPYmlCWlRZSlpkaWltRzlDbXdoRzNlclUtVjVEcVpiRmJfcjRwbmNUdzNvaGplbVJmU0VDRlpncmE4YXpaWFg0eGdzSlFIOXJKbmJ1YzJ3NW9zOXZrdUxxb04tcWFyNmxRNmJvS04zX0x0dUFZTzRDMDloNG5DRnMwVWlDVWVFZm5GcXV1Tk9QSlFZbTlLQ01jY1FrYXRZcEE?oc=5",
+            "source": "VIVA.co.id",
+            "time": "2026-12-27T01:15:00+00:00",
+            "title_zh": "VIVA 網媒盤點二〇二六年熱門話題：Innova Zenix 對決 Reborn、年度汽車大事與 XPeng X9 天窗漏水",
+            "summary_zh": "印尼主流門戶網站 VIVA 盤點了二〇二六年全年的網民熱搜與熱議話題，其中包括暢銷休旅車 Innova Zenix 與 Reborn 的車主大對決、年度車壇重大事件，以及中國造車新勢力小鵬汽車 XPeng X9 的天窗漏水風波等。這些涵蓋汽車消費與科技產品的熱門話題在印尼社群媒體上引發高度關注，反映出印尼中產階級對高單價耐用消費品與智能汽車的品質要求日益提高。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Viral WNI Jadi Calo Hajar Aswad Diduga Jaringan Internasional, DPR Dukung Kemenhaj Berantas",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNmoyU1RaOFlieWstTGJlS3EzbmJLS1BQN2NHd1FmeEI0SGkzUE5PUFpUWWdhTDNZcHYzcEFCRl9aenFmWDVzOVNpaDBPQ2Y0ODFVM3h6UHRGOENwQ0VCam1paEdmRm5IcXloVzJUdThscGdDZ2JHVmt5T1NtYldiaFNLaC1rSW4wQkhxMmtrcUlqaVpSUkUtYjUweWFfc3YzVGVFbnA5dEVoTURNcGhN?oc=5",
+            "source": "Aktual.com",
+            "time": "2026-12-26T08:00:39+00:00",
+            "title_zh": "印尼網傳朝覲黃牛涉嫌國際網路犯罪，國會議員表態全力支持宗教部徹底掃蕩",
+            "summary_zh": "印尼籍網紅與公民被指控在沙烏地阿拉伯擔任朝覲（Hajar Aswad）非法黃牛及違規仲介，相關影片在社群媒體上病毒式傳播並引發眾怒。印尼國會議員公開表態，強烈譴責此類涉嫌國際組織犯罪的行徑，並全力支持宗教部與執法機關展開跨國追查，徹底根除長期依附在朝覲活動中的非法仲介網絡。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Diskusi Ahkir Tahun, PWI Jabar Kepemimpinan Dedi Mulyadi KDM : Antara Aksi Nyata dan Panggung Viral”",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkFhdDlFbS1SZ1E0bG5VWkJaTXl2aEdCRXVvbGl3SjF3amRCWjFobk5GVE5aaXM2MFd4ZEYzYndKeExUSWRXM0U5SklGdnBzTFhZd2lVX25LZ1I0bG5KSkRvUzVjWnNQZ1lwaW5UaTBBUTFybkpDN1NqMC0zOThraFdWLVloRnB3QlVSa1ZpMXpnUHkzajVPck14NTlCUkFqb3AyaS13?oc=5",
+            "source": "Kabarindoraya.com",
+            "time": "2026-12-26T11:03:14+00:00",
+            "title_zh": "西爪哇記者協會年末座談：探討德迪·穆爾亞迪領導風格「實質行動與網紅政治」的拉鋸",
+            "summary_zh": "印尼西爪哇省記者協會（PWI Jabar）在年末舉辦了一場名為「德迪·穆爾亞迪（KDM）領導風格：實質施政行動與網紅政治的拉鋸」的深度座談會。與會專家與媒體人深入剖析當前政治人物過度依賴社群平台「網紅化」包裝，與實際地方治理成效之間的矛盾與平衡點。該討論反映出印尼當前數位傳播生態下，公眾人物與政治行銷對大眾輿論的深遠影響。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Mendadak Viral Bukan Selalu Berkah, Ini Risiko Psikologisnya",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDFXSFdqc3hubExPaXRaalVoR1F4SEU0ZzMtemp0M0Yxck9ISzVTOEFNT1VEajNXM1loTHNnVm93ajl0WF93bktXbHkySmRHZS1lVC1GZEx1QmtrNUtjaXZmQ184OEhLUDZrSFNTUEhMNmdfMk1Tc1hIMi1La0k1dmNZNGFJSjFSdDZ1M3hlZ3Y5MmtWa01hVmpLYlZwMzllejFtcDhzaC0?oc=5",
+            "source": "TIMES Indonesia",
+            "time": "2026-12-26T03:13:00+00:00",
+            "title_zh": "時代印尼專題報導：突如其來的網路爆紅未必全是福氣，必須警惕背後隱藏的心理風險",
+            "summary_zh": "印尼時代網媒（TIMES Indonesia）發表專題報導，深入探討當前社群平台上素人因故「突然爆紅（Viral）」的社會現象。專家指出，一夜成名未必全然是人生福氣，爆紅背後往往伴隨著巨大的網路輿論壓力、隱私侵犯以及嚴重的心理健康風險。這篇報導在社群網紅文化盛行的印尼社會引發共鳴，提醒大眾理性看待網路流量帶來的名利誘惑。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Viral Sepanjang 2026, 7 Tempat Makan Ini Bikin Orang Rela Antre Panjang",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRDAzZkhMWTNuTDkyTW5SZDQzQ3QtSFVOOWxfOExrSFN4TG4za2N1aGNBR0VrSkl1aHNoUlhKQXp5eEw1UE41MS1WYVJEVXJPQmNFWWhVQ3I3WnlWYzZIb01acFVtX2xJRUljTHBEZEkya0FobHkzRUVITTU1UERwS3JDeGpQOGhGdXNQd1pBYm92N1hxX2JoeWh6NXp6TFpreVpCMDRHUmtTelFfUmVQV0RXYjRHSnfSAbwBQVVfeXFMUDZBNXJtOEJENVo3djFST1l6S2tRYWhHTllGSExxZkFVSEVaRTRKenFHQVdpUWZGd1RvbVJJdlFGTGNFaGE1TDBRTWVLamhwSmxrMklZME5KN0RlU0pKWlIyaWsxQ21fYkFHZUVLeGZnMUs2UUZKZ1ppeXRoVGRJMWs4N0pPQTA5SFUxdS0xRHJTVDI4bVFJbHNSbExWZlNHOTNGX2NDLTlDRl9lLVZHdUNmYU90QmM2S19oUy0?oc=5",
+            "source": "detikFood",
+            "time": "2026-12-26T10:00:25+00:00",
+            "title_zh": "美食媒體盤點二〇二六年爆紅餐飲：七家排隊名店吸引大批饕客甘願排長隊",
+            "summary_zh": "印尼知名美食媒體 detikFood 盤點了二〇二六年全年在各大社群平台引發病毒式傳播的七家超人氣餐飲店。這些店家憑藉獨特的網紅行銷、特殊口味或吸睛裝潢，吸引無數印尼民眾與饕客甘願花費數小時大排長龍只為一嚐究竟。這反映出印尼都市消費族群對於新型態餐飲體驗的狂熱，以及社群媒體（TikTok/Instagram）對實體餐飲業引流的強大統治力。",
+            "impact_zh": "這證明 TikTok 與社群短影音在印尼引發「病毒式傳播」的強大威力。手遊在推廣行銷素材時，若能善用這種「網紅打卡、排隊熱潮、吸睛趣味」的短影音風格，將能有效降低獲客成本（CPI），吸引年輕玩家下載。",
+            "priority": "medium",
+            "important": false
+          },
+          {
+            "title": "Viral Bocah SD Naik Motor Tanpa Helm di Tabanan, Polisi Sambangi Rumah Orang Tua",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ19UdUZaOEdTSXJXV2RXbGdrS0duVjRJYlNHVFJacjZMVTN4SjVncmJ2UnlFYm5TbEpKa0phdGNZaHJtRllZX1ZpRzJ5bS1ibUdZdkJzS1NFMnNZT1U2U2wtem14SWVpVUNvNW9lTWF5TDhqdUVfVEJpdkMyRTdMM2poOWl6UFJUYnVCbHd6Ynk0YWlzNVFSZmdaNGlQWGlUSjQ3RFFBS0VYWTVXVndtMGt5SzY2bnF6TzJtU3Z3OA?oc=5",
+            "source": "transportasimedia.com",
+            "time": "2026-12-26T02:18:08+00:00",
+            "title_zh": "峇里島塔巴安小學學童無照騎車未戴安全帽影片爆紅，警方循線親自上門拜訪家長",
+            "summary_zh": "印尼峇里島塔巴安（Tabanan）地區發生一起未成年學童無照駕駛機車且未佩戴安全帽的危險駕駛影片，在社群網路上遭到瘋傳。當地交通警察局高度重視，透過網路線索迅速鎖定並親自派員前往該名學童家中進行家庭訪問。警方對家長進行嚴肅的交通安全告誡與法治教育，呼籲家長切勿放任未成年子女違規駕駛，以維護道路交通安全。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          }
+        ],
+        "重大事件": [
+          {
+            "title": "Terjun ke Titik Banjir di Ciwandan, Wali Kota Cilegon Imbau Masyarakat Waspada",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQlFCX1Zpb3JsVmFkeFBXaFNvYmpET1Q2SlJCWlZwLThVN0ozNWFIWVZyUzRXTVhvOWprVGx1UkUzR3ZXZTBIZEdiU1E3bVZoc04zdTJhY3dENzJnbmJvZ29LR3VQaU96SjRfcVRFR1dfOEZoYkdFaXpBa3YwNEZNRkhmTHRlcTRMMTNPYWlwUkxFSmUyRXpuVGJCeGVDYzdnX0pjTnB2VVhmRzFWd0x2VUNKNk5OZTJuU1pLQ3RoYWdVWWJQTnBEU3hR?oc=5",
+            "source": "Berita Cilegon",
+            "time": "2026-12-26T18:14:34+00:00",
+            "title_zh": "西萬丹洪災現場勘查：芝勒貢市長親赴災區第一線，呼籲市民雨季提高防災警覺",
+            "summary_zh": "面對印尼西萬丹（Ciwandan）地區因強降雨引發的突發性洪水，芝勒貢（Cilegon）市長第一時間親自涉水深入淹水災區勘災，慰問受災居民並指揮救援物資發放。市長在現場向媒體發表談話，強烈呼籲處於雨季高風險區的市民務必提高防災警覺，配合地方政府的疏散與防汛指示，以降低極端氣候可能造成的生命財產損失。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "[HOAKS] Foto Para Pemimpin Dunia Mendukung Gibran untuk Pemilu 2029",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYkhBdHA0M1g2YmZJMU9Ib2RTcXNyVFQyNWl4dEdBc2VsRlJwQWc5dHBVUDZ4NHVOa255d2FrRE5pTnlxY0lnMnhhaE5CQ0U1YjBJUkhNcW1qc3JwOUJyOWVydnNBSFNHWEdlTG4xRTJ6aURld3VlSHFDbXZuUzJtSTZnLWs5Mm15U094WHUyVnZzLXppQnhVMERxbGllLXlMMGpNM01iYktKcGZiSDF6aE5JSWFrbXFTc0E?oc=5",
+            "source": "Kementerian Komunikasi dan Digital",
+            "time": "2026-12-26T16:06:00+00:00",
+            "title_zh": "印尼通訊與數位部闢謠：澄清網傳「世界領袖合影支持吉布朗參加二〇二九年大選」為假訊息",
+            "summary_zh": "印尼通訊與數位部（Kemkomdigi）發布官方查核公告，針對近期在社群平台流傳的一張「世界各國領導人集體合影表態支持副總統吉布朗競選二〇二九年總統」的照片進行強勢闢謠。官方證實該圖影為透過人工智慧合成的惡意假訊息（HOAKS）。當局呼籲網民切勿盲目轉發未經證實的政治造假圖片，以免干擾國家政治安定與社會信任。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "BMKG Keluarkan Peringatan Potensi Banjir Pesisir di Kalimantan Barat pada 27–29 Desember 2026",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaUcwc2I2alU4eXJkYjJlc3pqZEZhWmxacmpXU21uWkRTQWtRcm9Dc0tjNG9pZ0tidDUzTzZuTjFNOFZPSEY0UFFEN0hyVk00Y2Z3Rlp2VVlJbjVfUEd2TFVuUHlpWUIwbVhDTGdFa3pqb2dadVg3RGltaWFqbmh4VElodFJBSzhDcmZNMXhId3FhdDZpY2FGLUdid0JmcHhsLVRtVnlqdDhqWXhYRUdQd1dHU1ZMWG5reV92ejlKSXVZUmZpSGNRMlNGUjF5Qlg5bjdSOEs2MA?oc=5",
+            "source": "Pemerintah Kabupaten Kubu Raya",
+            "time": "2026-12-26T11:50:55+00:00",
+            "title_zh": "印尼氣象局發布西加里曼丹沿海地區潛在沿海洪水警報：十二月二十七至二十九日嚴加防範",
+            "summary_zh": "印尼氣象氣候暨地球物理局（BMKG）發布氣象特報，針對西加里曼丹省的沿海低窪地區發出潛在海岸洪水（Banjir Pesisir/Rob）黃色預警。預報指出受天文大潮與季節性風浪疊加影響，十二月二十七日至二十九日期間沿海地區可能出現海水倒灌與淹水災情。當地政府與居民已被要求提前做好防汛準備，保障沿海漁村與低窪社區的安全。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Gempa magnitudo 5,6 guncang Flores Timur pada Minggu dini hari",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSjhFVU4tSVVfTkpqTTJka0FZUTJQRHp5eGNsY19EcVAwY1dJMXdqclFxZjVzeUN5djBwMXFJT0habThIelprRE84clJzZmhoRV9PQllJeDVnd1Rnc0FyZWRUZDJDLXhYTV9NZ1lHTFlTUEpuMUVBR0d2cGFNUVh2c0JZR20yZkdMZk82OWdJQVJKaW9EeVVHSHZRVXBybjNrZjRuOThqMjVQX3c?oc=5",
+            "source": "ANTARA News Makassar",
+            "time": "2026-12-26T22:55:30+00:00",
+            "title_zh": "東印尼地牛翻身：東弗洛斯島清晨遭規模五點六地震襲擊，氣象局持續監測災情",
+            "summary_zh": "印尼東努沙登加拉省的東弗洛斯島（Flores Timur）於週日凌晨發生一起黎克特制規模五點六的有感地震。突如其來的搖晃驚醒了深夜中的當地居民，許多民眾紛紛走避至戶外空曠處避難。印尼氣象氣候暨地球物理局（BMKG）正與地方救災單位保持聯繫，密切清查各村落是否有房屋倒塌或人員傷亡災情傳出。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Pemkab Probolinggo Asesmen Tiga Titik Kerusakan Infrastruktur Akibat Banjir Tongas",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMjJDTklJak8tMXVXeXAwSGtVUFF3UTF2bWpmRVYyNzZzSXVJZjhhS0N4TjBxZE5OZnpTVlpMREJVaHk5cUdDV25aZlRqTVo0eXBqQjRxaldleWYzRkJBbFoxMkdwbEtCN3doUzFFckdvVHJIMVpiSW1lNFNLV29scDJVX2lVejNmSkgwbXNUNnl3WmZBSjN1VUxudUdncDNzS24zakNKTWhiNVNZMlhuUkpR?oc=5",
+            "source": "Pemerintah Kabupaten Probolinggo",
+            "time": "2026-12-26T05:11:00+00:00",
+            "title_zh": "東爪哇普羅博靈戈縣政府展開災後評估，針對東加斯洪災造成的共三處基礎設施損毀進行評估",
+            "summary_zh": "印尼東爪哇省普羅博靈戈縣（Probolinggo）政府針對日前東加斯（Tongas）地區因豪雨引發的洪水災情，成立專責評估小組針對三處受損嚴重的橋樑與道路等基礎設施進行實地勘查與技術評估。縣政府將盡快提撥緊急搶修經費，修復受損交通要道，以便盡快恢復當地居民的日常出行與農產品運輸供應鏈。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Gempa M 5,5 Guncang Laut Flores, BMKG Pastikan Tak Berpotensi Tsunami",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVG4wWmt5R3F2RVkweTMyMmhIaElORVlWNHF0bnphc2g2Zk00WjR1bnZzUS1PQzlwSnlQd25NOU1OTGluYjNMLWVWaE5ySkVhal92NVYtTGJreUlnbmJtQmZia2lKcmFfZkJaS1U3UEdSME9qYTJoemMwUlJ6UEVtTkoycm1NRV9PRlpzLW41X3ktRWRKbnJiMU1fTjR0MnRMZExQRmhZaExLaWpHX1paVV9Jajh4RHBPakUtYkt3?oc=5",
+            "source": "Kompas.com",
+            "time": "2026-12-27T00:18:00+00:00",
+            "title_zh": "弗洛斯海域發生規模五點五地震，印尼氣象局第一時間確認無引發海嘯風險",
+            "summary_zh": "印尼弗洛斯海域（Laut Flores）發生黎克特制規模五點五的中層地震。由於震央位於海域且深度適中，印尼氣象氣候暨地球物理局（BMKG）在地震發生後迅速進行數據演算與海嘯監測，並第一時間對外發布公告，確認此次地震震源特性並未引發海嘯威脅，請沿海居民保持冷靜，但仍需提防可能發生的餘震。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Bulog Abdya Gercep Salurkan 10 Ton Beras Untuk Korban Banjir di Aceh Singkil",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY3JoSUQybnhjbmFxSm5lSWpjanBEWWE2N1pQZ1U5Q2dDVExlLVNqT0hRUThXVlVkN3RvdEMwZFQ0Q2hZQkdzQkYwY2tBblJHZzNtRXl6X2dGT1RwZXFjUzhKdGpkeUQyLUtJSEItMzNDV0k5R29fS3lQM1VQQ2cwWU5vQXlaZVNaZTQ5RFI5Z1hUdm1PdDY4R2tnVFlGSUhCbzBlZ2NtbzdNMTh0TjFYY0JwZzlCTjExWDFzbHY1NTI4eldMTGd6dFl2aF9aVWduaDZySUxKMGhTOW1OSmc?oc=5",
+            "source": "pemerintah Kabupaten Aceh Barat Daya",
+            "time": "2026-12-26T18:23:05+00:00",
+            "title_zh": "亞齊西部國營物流局迅速反應：緊急調撥十噸白米救濟亞齊辛格爾洪災災民",
+            "summary_zh": "針對亞齊辛格爾（Aceh Singkil）地區遭受嚴重洪災圍困的居民，亞齊西部國家物流局（Bulog Abdya）展現高效應變能力，第一時間緊急調撥並向災區發放總計十噸的儲備白米。這批救災糧食將由地方政府精準分發到各個受災戶手中，確保災民在水患期間的基本糧食供應無虞，緩解洪災帶來的生存與經濟壓力。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          },
+          {
+            "title": "Gempa M 5,6 Guncang Larantuka NTT, Tak Berpotensi Tsunami",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcUtyd1V3RUJtNWZVTE55NEZsTVRBcmhfSWw5eXRNSm9NQTVnczhZZUR3OG1CMzRrWXJJQllXb0lEeEs4dmlmeHBVZ3Fmckgzd2k4MHY4UnRjSWs4dUVaQUhIdDBtUTAwYTc4RVFkaVVIRi1kaXVEZWpqaTVQQWtvMVBKaXVNb1RWQVFJWGc4Z1dlZUV0TEViT0VFTWnSAaIBQVVfeXFMUGpyZnAwZ0tsRHlhNE9BMVlQbXkyR0hjVHh6Um8zMTl2WmlLQkRidWVQVV9aTXNFa0VnWDduQmVBNFNkNThsbEZmVl9SZzQzYXIyTHhJLVFscnlxM3EtWENpeVZJYm4taVM3ZU1IbFlQemhVLXRGZDFzLTN1WGdPV0pJOENDQ1l2MnJYc2toQkFBbXp1OXdmb1A0elhrZWpQRGVR?oc=5",
+            "source": "detikNews",
+            "time": "2026-12-26T21:23:44+00:00",
+            "title_zh": "東努沙登加拉省拉蘭圖卡遭遇規模五點六地震襲擊，官方證實無海嘯威脅",
+            "summary_zh": "印尼東努沙登加拉省拉蘭圖卡（Larantuka）地區發生規模五點六的有感地震，當地感受到明顯搖晃。印尼氣象氣候暨地球物理局（BMKG）隨即啟動應急機制，確認該起地震未具備引發海嘯的條件。雖然未傳出重大災情與人員傷亡，但頻繁的地震活動仍讓當地社區與地方政府保持高度警戒，隨時準備應對可能的後續地質變化。",
+            "impact_zh": "相關性低，僅供背景參考",
+            "priority": "low",
+            "important": false
+          }
+        ]
+      },
+      "rates": {
+        "USD_IDR": 18431.03,
+        "TWD_IDR": 557.94,
+        "JPY_IDR": 113.83,
+        "fetched_at": "2026-12-27T10:01:59.424837+08:00",
+        "USD_IDR_change": 0.0,
+        "TWD_IDR_change": -0.01,
+        "JPY_IDR_change": -0.02
+      }
+    },
     "2026-12-26": {
       "generated_at": "2026-12-26T10:40:32.073057+08:00",
       "categories": {
@@ -7019,366 +7575,6 @@
         "USD_IDR_change": -0.02,
         "TWD_IDR_change": -0.02,
         "JPY_IDR_change": -0.02
-      }
-    },
-    "2026-12-12": {
-      "generated_at": "2026-12-12T20:00:14.603102+08:00",
-      "categories": {
-        "經濟與匯率": [
-          {
-            "title": "Industri Pangan Olahan Jadi Sumber Pertumbuhan Ekonomi Baru",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tTk5vSXlMV3lwblBMVGIzT2s4dGczdFlFb0RMUk1RdmczNk9rcnVrMW9ESlhQcHYweHQ4RmlDN3BLcHdFLWZ2dkhVSmw0Qm1fTHBuNE5yTjQ3LW5r?oc=5",
-            "source": "Pemerintah Kota Yogyakarta",
-            "time": "2026-12-12T10:29:42+00:00"
-          },
-          {
-            "title": "Komitmen Perkuat UMKM dan Ekonomi Kreatif, Pemprov Jateng Terima Penghargaan Inspirasi Ekonomi",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV0w1ZnQ1am94TW0xcjFyRk9ROTZVSEhMX3FPZjMtellPZ2gwZUtJVDNxaURMZnpvSlJJN25jOFFmbUdIYzhiUVg4WmR6V0tnY3l6bTZjemlfRUJSMkJrVnRkX1Byd2xxd1QzTkxjbkk5QTAzdzltbVY1a0lGbno1SkJySjMwdGg0RXhwbnItcVpTT180NksxWTNreVlULURTMld1dHBELWhfcHVPSG40VklkZFBlRFREc0thNXlkUFVwSzB1?oc=5",
-            "source": "Pemerintah Provinsi Jawa Tengah",
-            "time": "2026-12-12T06:38:47+00:00"
-          },
-          {
-            "title": "Merajut Ekonomi Kreatif dan Wisata Aman Bencana di Nagari Koto Kaciak Maninjau Kabupaten Agam",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaE0xeThFM2ZTa0hYeGRqTnpGU1Nhcy1OVjkyUWc2azBvT25RWExiRDNYT0NwbzdIOFV2dGJEdXBZem1RVTJOUGZSWXZEWUZxQkxIdUFiLWFMLWp0ZEJCZUVQZ0o0UDI1RzJRTkJ0UEoybkRYSWVEUEtVOFUyNnhUZ0FrSXZ2dkxjMXc?oc=5",
-            "source": "Universitas Andalas",
-            "time": "2026-12-12T10:23:58+00:00"
-          },
-          {
-            "title": "HUT ke-27 DWP, Perempuan Berdaya Perkuat Ekonomi Keluarga",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXV3MUlzUWVYeHBoaEwtaXdXektWOWx5bGlzbkI2OWMtUlcxbTBEZjZJMlNXeEVBb1huOEVqZDZzbVhub0MxSFBRZGN0RDFPUFdhM1dKRVpNdzJWaXVJdGpUT1J6czJubUxjUmh1Nk5rUkxuWVgyX0dVWDBCdXlDc2pWTjFXRFFLN01oR0lRSVNZM1Bobkg0MjhaU1NSWVJuQURIRk53?oc=5",
-            "source": "Pemerintah Provinsi Gorontalo",
-            "time": "2026-12-12T09:55:04+00:00"
-          },
-          {
-            "title": "Stok Aman, Pemerintah Jamin Harga BBM Tak Naik hingga Akhir Tahun",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb2x5dzR4QmVwYkEzYk9TOHpvNHlILWthYzN2M0VDdWxRSmJGT1gzek1wT2k3aWpMQzRDWlV6YzVkRGVIekhCVVhmVGNXd2JxZlpQdFF3X2xjQm5remdYWFEwSUhVajAxblNkZXJwcEtIY3JycHdnbWNuRFNoa1AyZTI3MnQ4UU1fY0MtajZLTF9YdGRtYjRRSWIzZEoySTljNTc1M2c1RWsyTWEzeE8zUW5n?oc=5",
-            "source": "DDTCNews",
-            "time": "2026-12-12T02:30:00+00:00"
-          },
-          {
-            "title": "Gates Of Gatotkaca dan Ekonomi Lokalisasi Bahasa, Mengapa Menerjemahkan Game Tidak Sekadar Mengganti Kata",
-            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaUdndzQwSXc1bWVMX25lc3lCMmhTX2huUzE2QUtxVEhIaVJDNU1HRFJ0SmJmRnNCOHdJb1UtUjdfa281SWdsT1R2RmpzaXNkUFY3akNRdWpvTldqYmNDeWpSY0wyYzNmZ1FfY2R1MDhid1pVdGE3ekp4TTBFcVJBZmhlSUlvOWladVdBazQxTnlweGVYQ2k4WVlMcjJfd1ZRWTAycElHNHBTYUUwV3UtUFEwdThBcmtyU1EwRElWUXFNc3lHc0lqNkwxWXhtZXh6UF9ENnJuS19Jdnd0elhZ?oc=5",
-            "source": "MMC Kabupaten Gunung Mas",
-            "time": "2026-12-12T06:55:13+00:00"
-          },
-          {
-            "title": "Patroli dan Monitoring SPBU di Wilayah Hukum Polres Mesuji, Stok BBM Bersubsidi Tersedia",
-            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSElfWnhobXdEcHd3MWZ1czdYMXpxcllXWHZlTGo4YmNsQ0ljalNuSklqOEszc1BBMEdLNFVKUkJuQUt0cm9vSlVHdzItWklXcExvVVMxTFFja3RpMkxuVHVzeTNSZnRjY0xob1ZpSEZxTU14VU9nb0M0V2pWNVFaTmRwODF4QnRGVVFoVFlhRnZ6b3NtMUpfaHpVTU15OTE4WnZ2TklYY09GTmotd1YwNWdIUXJ4eEQtbHlZUmhPZUhwUFJGaTB4V1JtWGNycjNlbWZyLTZ2QkkyV19PLVQxQ1F1OEk?oc=5",
-            "source": "Polri",
-            "time": "2026-12-12T11:15:08+00:00"
-          },
-          {
-            "title": "Gubernur Anwar Hafid: Infrastruktur dan konektivitas perkuat ekonomi Sulteng",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXJIbERsV1M1dzBRLWx5NWRvMWplcHRFOGdpTENQbHk4aDFLWFd0UGJUMnA4NDJnVEFYR0R0anJOd3dCalNqWk1CSVZHY28tMHZMV3BGYThzdmpBSldFZ2NZMUZYZ0N2eEZDYWtuTldDR1pFb3RiaWsxbWYyYzc2LVZDMWpzTl9GdFF3dkJkLS1UY09KQW5pVkRrcDI5X1Q1U1hyUWNoYVV2ai00c1JWU0hoZm1xeWZTcHQ0Sw?oc=5",
-            "source": "ANTARA News Sulteng",
-            "time": "2026-12-12T10:46:18+00:00"
-          }
-        ],
-        "宗教與節慶": [
-          {
-            "title": "Sidang Isbat Penetapan Idul Fitri 2026 Digelar 19 Maret",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjZOcDV1Qk1pd3FSMEd5T09jX08weFZpZmdELTlnaDBUejVJeXhIek5kVUhSNHJsUFlrRjMwdXpjZEVjMkdZMHM4NFR0MkExQ3NFN3BhY2Fqa1BzMWRfdFhjakJHTEVrTEF4MDlqeFNCMUE1SkxGX285OW9fUThQVjZtMDZtekRuV2NTS1puLUZmUERxelprYWcycUgwR2c?oc=5",
-            "source": "MAN 3 Bungo",
-            "time": "2026-12-12T06:04:46+00:00"
-          },
-          {
-            "title": "Ada Puasa dan Lebaran, Ekonomi Diharap Melesat di Kuartal I/2027",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFBqYnVuYUIyTlFqQUZSZnhBOVZMTmlpWGJHQXNLUEJ2SEozMDhidk4zeG1YOHFBMGNvWDZMZUQ4WWlINENkdUpid0t3NnNyVFRTZWxEanNtMlhyOThHZEs1empoY3BwbFg3aGhYZkhqYmRGVkF3cWRrdVc1OWJneXlQWDl5M3J0UThMMy1FRFg4OWVKWWZHbzJfbHlMbVg5V25nOS1YM0tIZE84VFZZ?oc=5",
-            "source": "DDTCNews",
-            "time": "2026-12-12T03:00:00+00:00"
-          },
-          {
-            "title": "Muhammadiyah Tetapkan Idul Fitri 2026 Jatuh pada 20 Maret 2026 esok pagi",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZmNNS1U3bGtnMVUtV2pYQ1lMR2QxUkNoekV2N0wxbjNlbVY5NnhtblZyVmpXSGF4U3V3bENwd1JEd0hEdUdGUE96WEhWQzRBNWhsQi1naUo3dVkxRVB5bGRKVEd1U3hnVGEyRHpUV2tCTF9DS09Rc3hFTVRYck1IWnFKRjNvenFyYWtoOGd5VERJX2xfM3pfaTdLbXQ5M01GYTBJQ2NYSFZXV3FMM1Bla3VGcUNuQQ?oc=5",
-            "source": "MAN 3 Bungo",
-            "time": "2026-12-12T06:46:16+00:00"
-          },
-          {
-            "title": "Rajab Adalah Tanda Ramadan Segera Tiba, Ini Saatnya Memperbanyak Amal Ibadah",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVVhbDdhS0JnWDhfTlItd29HUWNPZHNvYVVWM1ZUVjQ0SWNxMDVWWkJvMUpma1dvV3QwY0JsVGxTZDVSbUZVejFaLXNEaXNEYUVvNzRiaWg5LUxvVm9ab01UZHNMVDk0dnlsX2M5ZDR1TzFwT3NQbWhxUTA1R0duVmpQU0VyYzFXeTVFRE9NdlVsbWRqTkNHczQ0WThLVGRoLVdjRk1PclFMZkY2RkE?oc=5",
-            "source": "Chanelmuslim.com",
-            "time": "2026-12-12T02:40:27+00:00"
-          },
-          {
-            "title": "Link Download Kalender 2027 PDF, Lengkap dengan Jadwal Libur & Cuti Nasional",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbUVSWWpEcGszN2VzMXZnekRwbl9Kbm5obXZad3ZELTZYSk5LcnJob0FQU2hqUEJuVkpsUlpkcjV4NUxRUFdmN054MXFkVVUwSmFqYjRIUGtiQ2FjZW1iVlQ5b2NuYnpZblA5emprZzJPU2VmNXpFUnlSNHREMGJ4Qm5uWWRQb3ZnT2l2bndjTFNyOUU0alQ1TkhXM1pXa3RodkdqLUdEenppT3RvWWplS0F2WG00NG5VZ3ZjdE14RmVqcjjSAcgBQVVfeXFMTmJEd2tERFQwTnZhbGtrWUlZMDRPZDRGNWtqMTNNY1d3OWxtNERZbWY1SklEdFVGWEVyUGRqMVVJUmI5OXhBUU5hbFFDMFcxV0JyNFFNcGxEU0JobzNGbFlkakNHalNXLS1lOURvTUdYaHZCZlBPTTBWVkhDLU02UzYxTEU4YnJuSVo4MFNRWDRUTlhnR0V4RWo0ZDlpeTkzamp5eldYZF91MG9HeEl5dkpqN0FrR1I0MFZEMl9DamQ4MVhqbFZMaTM?oc=5",
-            "source": "detikcom",
-            "time": "2026-12-12T10:15:05+00:00"
-          },
-          {
-            "title": "Kapolres Sukoharjo Jadi Khotib Jumat Keliling, Ajak Jemaah Sambut Ramadan dengan Perbaiki Diri",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZmRKS05PS1hWQXRraFpUWFBieWJkT3hEZkJFaVRhaV9FOGwxYWR4S0pNMzhUWUswNmlMeldMTzZtbGZfZ2NXUk5uUkxad3JsdjBHbmxST2JvZl9BQU5QTXVLRkhLXzhSVjllRVpLU3ZoT0RiSFk3Q3VUSXF1MEQwcEVYOWdEU3pWQnpLLWdqRGVyOTR4N3djd19SbDV4QzBqemVxMF9zdi1Uc21lY1dtN0pLSkdQY2poelQ0QVRNbw?oc=5",
-            "source": "Polres Sukoharjo",
-            "time": "2026-12-12T10:54:48+00:00"
-          },
-          {
-            "title": "Tips Atur Uang saat Banjir Promo Harbolnas hingga Persiapan Ramadan",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSUU4Z01ia09SU1d0WTZJR3NmNXY5bmxDYy1KbVJTVC1rQUlYWHVkSkVYSUd4NkxSdHdQdHVvU3BIWTJ1c2JjSjQ2NkxrNkxWc1lEWlNOQW14Y3NTQnM0R3otN3NiMG44dWIzb1JBNWZNUVF4YnRad1dfQ3JTUVFTTGIwUmE5N0xGeldBaWNfMC1EZ2lsMDQtdWpSU0R0bUMtaHVMZ2x2Z3pDT3NUVHdtN0VUQi1CYjE4M3JlNjAxNGVEckpsd3MybEJ30gHPAUFVX3lxTE5oVFFqVFlkc2QtMkhsaDJscENGeUxlamJ4akUwbjBSZERzMFRXYXc1Yy1tZXR1Qy10cDlLZGwtVmExVmprNzVucnpqT1JPaXhoNVVycTZqVUM4bHliT05XVW9PMUhfcV81eHA2a1d4UVg1Wm5yTnk0SWNYaFhOc1hmRVl2NEhZTDRFZmJnTTRlMTdDdUpjVFFUMlhzMlMwQWhHdnQ2WTkyajFsMUp3bl9JWjRjUmZjZHBnZm1OdUVPUHd4MzBqLWNxWUZDTnhHcw?oc=5",
-            "source": "CNN Indonesia",
-            "time": "2026-12-12T02:10:19+00:00"
-          },
-          {
-            "title": "Pemerintah Tetapkan 18 Hari Libur Nasional dan 8 Cuti Bersama 2027",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0pVbGNRRlVOWmFUS2FZUkFqTXhfdVN2N2s3SDIyUzY5eXFXeDNhWmJPWVh4ZWdROUFBYkxvRzVMaXUtdGZ5WnY3Wk5JSTROS3Z0LXMtYlY0ZFlWS2xBbkRaME1uMmp0MEJRNUg3MVpUU1ZNVlY3cHpscGdVOXM0bE0xbU5sQUVqa2w2ckRDekhFUDFtbnNXZw?oc=5",
-            "source": "Infogarut",
-            "time": "2026-12-12T05:59:59+00:00"
-          }
-        ],
-        "法規政策": [
-          {
-            "title": "Jumat Keliling, Kapolda Brigjen Pol. Yustan Alpiani Ajak Masyarakat Perangi Narkoba, Judi Online Dan Kejahatan Jalanan",
-            "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOU0lWd3lQS1lZRlY5bGtabHBmZk1zazFiLWwtbkw1dWVKQTY5ZjFpSXZhNERIUEZpUG9IMVRuUEhnMWxTYkNnWGZhNFlNbTBBdDAyV0lTQXRBLVZyMGR4Sk5GQ184c1RFT2pBRWRtUUwyOVA4R1Y2ZDkwVVZpTVBEWmpVc2hRaFBUNXJuS1Y4bGhCNUt3MFdjV1dRNHppZnVXS0FXdktSQ21lNEQ3ZWZNQ01HeUlmUGtIOEZDQWRIZU5xUkNzbWY0U1pLYmlqeWJpOU5YbEJOVFhLVHlQc0p6TjYycWFLaDlBX0hmQS1XejVDZGtUSDhHenBUWUY?oc=5",
-            "source": "Tribratanews Polda Lampung",
-            "time": "2026-12-12T11:58:19+00:00"
-          },
-          {
-            "title": "Siaran Pers: OJK Luncurkan Peta Jalan IAKD 2027-2031 Perkuat Ekosistem Keuangan Digital Indonesia",
-            "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTEtzQVptZEh4bTZsME1NdXVkSnc0bmg2LXF5NUdCYmRnYU9PZkk0S2dGeERNTVlWQ1FQcFFwb2RUVTY2T1R1UzdUMHh3YzZnRzFtSk8tcmh6Rko0RnMwb25PZWM5QVJid0hnSVJlcDhSV1ZvWnlOSy1qdEtVeU52M21zYXVrd3hVUXRiY25QQTdWN1Q3cTdZZzRicXRvYTBJYTI0RkhYQklESTNrZndKcmo2MEtZX3dFYkNHQ0ViVWRfVXJsQk83akJ0cTVuZ0NqaG5vdEpmWDlRQUdGT1QxTWZGZ281Szd4N2lhSkNCOFhYdw?oc=5",
-            "source": "OJK",
-            "time": "2026-12-12T03:36:22+00:00"
-          },
-          {
-            "title": "OJK Sulteng tekankan percepatan akses keuangan daerah harus berdampak nyata",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdWxwUk9yWnNob1lYbERxajFnZDc1SzBPQ01lblp4S0dOZW9PNmNQQlV2enhrS1dhWnpIcUplRWRVbVpka1RxTE5VVkt1UURDUDF5ay13d2YwZExMbjRSQlp0NGppeEc5SmdHT1d1N3dWMTR5TTRfUG1vQmtOOUJFcUtlakYwb2UwS1Z4cnVGRVJaNnhMSkE5OTFYOHFJVjQtLW5VQU1mNW80NXdlV1k2bDZlbmg2ekZSbk5GXw?oc=5",
-            "source": "ANTARA News Sulteng",
-            "time": "2026-12-12T04:48:02+00:00"
-          },
-          {
-            "title": "Pimpinan Komisi XI Desak OJK Moratorium Pindar dan Berantas Pinjol Ilegal",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZjdLZnJxMklPMk9IeU1xS3JucVlGTTRPY2FLZUh3emh1RHMyMy1CZ3l2S3k5SHdtZGE3OXgyQXcxOEhuQTR6YTlxaTRfQ1hmRDNDX0J4bDBqQlBYbmJHVWNnUjBQa1dYOVlsMG1wWDUzclhqdzFDdHNEZmM0czFiSmYtVnJ0d1Rjb0FlVnFzUGtuUWVwMU1YMnc0THpaaEJvX2t5NzdZZ0ZSZS15RmVvTXc2T3pEUUJ5YTUzeEFpcTBFak9D?oc=5",
-            "source": "Kompas.com",
-            "time": "2026-12-12T08:13:00+00:00"
-          },
-          {
-            "title": "OJK Limpahkan Tiga Tersangka Kasus Manipulasi Saham ARTI ke Kejaksaan",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZk5MUS04OUxoRGhLSHVOdUpHV0pYWVJ3Nko2NlBMenkzQlduR1JRRWlrMlM4SWhxZHc2aFlrVmdOeDRKeGZKSFdmekQxaHc3d1Z3Ty1JTzlDX2lDVTZOSnp2U0lOME9COFlMcEJ3RGZ4d3NSa3Q0TlRWQzRCbWJzRFl0YVduY3ZtNHRrN2VJeEJHUVZXRk5WNjZlR1VmNzg?oc=5",
-            "source": "Radio Idola Semarang",
-            "time": "2026-12-12T04:08:52+00:00"
-          },
-          {
-            "title": "Berikut Aplikasi Saham dan Investasi Legal yang Terdaftar di OJK 2026",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqZ0Q1UXNCY0F5Nml0YkhhZXpkcDJ3OEdtUXRFaFh5ZXFLS1YyalFtaG92dlRqTVE4OWF1aEdwNERZRTNBNE1MZ2tGcmV0N0tFNFpOVVpGZkpvUGlaSHBFWFNiejE0UQ?oc=5",
-            "source": "TradingView",
-            "time": "2026-12-12T04:01:30+00:00"
-          },
-          {
-            "title": "Lindungi Generasi Muda dari Judi Online dan Penipuan, Polres Pandeglang Sambangi SMK PGRI",
-            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWtDYm96MWRzakJMT3VfSDBlR2pZZm5wa3ZvOUtwbmtUc01XWkdBaFJNRzdmdDhOMjVIb19yR1dGRHBtXzAwdzhoOGpwcVhCaUlQM1F3eHBmT0d1T0psYlhBd1BKUnI2c2pzZDlyYkEwV3kwbml2dll0YXd2SWJ5bEY2NGVacFROUmMtdEgtZnZpdy02YzBwalVEcDA1eFoxYXN1cWxDM3ZnR0xEb1l5QkVCd0R6dzNzNXBKaExjbnhqSjlJcG41N1JlQWlmR0Uz?oc=5",
-            "source": "https://tribratanewspandeglang.com/",
-            "time": "2026-12-12T05:25:44+00:00"
-          },
-          {
-            "title": "Jumat Keliling, Wakapolres Kukar Ajak Jemaah Masjid Muhammadiyah Tenggarong Perangi Judi Online dan Bullying",
-            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWmY2MTFtZi1ROElINEpwRF85TlFwZUplVTRGM1FGUnlsTzNReGpyMkxrVXpMMThfd3V6MWpwdEpRRk5mUHhHdExabWZkV0ZuQUJNLUhQb2YwbXBIc0QyNDZKeTdUWnJQQjJ4cXFudzJHUWpSdWdFbi1zR2RPWGhVbGo2TjYySWtYNHVub0Y4S002UjRNSmhsMlFPWEdJT1R2akV5Q01rcHR6RWlrRU5IQXh0SnJldXlhV2stc01WazVadVBkYkliNVBVbkVaUm9weUd1cVRYYklFeDNKek1jcWN5RERic1BNOWFB?oc=5",
-            "source": "TribrataNews Polda Kaltim",
-            "time": "2026-12-12T07:46:36+00:00"
-          }
-        ],
-        "行動支付": [
-          {
-            "title": "Dana Abadi UB Targetkan 64 Penerima Beasiswa Baru pada 2027",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcTVCQUdLN0dNRVE2Z1dyajFmS3hjSFdESF8xNHhuOEdSWDZXcEhUTGRmVG5JOHFnUDNXUXZBX0tzVU5RN05nNjRKRHZ4Q01JRUx4UmdTcmRUWWRKWV9ranRja3JOSkF5UzN2TzlRS1l4eUU0bGx2dVpwTWJ4Z2RrLXhnQzlpYXVCdVFKc1dpc1BHWXluYnJ2V25wQXlwSU1XbnNaQ0pYUkc?oc=5",
-            "source": "TIMES Indonesia",
-            "time": "2026-12-12T08:57:00+00:00"
-          },
-          {
-            "title": "Bulan Dana Kemanusiaan PMI Kabupaten Cirebon Lampaui Target, Dukung Penanganan Bencana-Stunting",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWXBUamYtT3JJWGhOSmlMMW9mYUZXbE40QTA3bW11T3h3aXJwdXVMS3NtVkFhT2lMQmdpVE5LaUFOUWo0MDlBUDZpMEtEWUdyTHZTeHA1Z1BtSDRVX0NNVFM3NnhFYmN4N3Y0bVBka3F2bEFzUzVKUWVCdXZFZjAxTHVNNVJOOF8zMUJhVngwaGpUMWE1M0xHanZwNlJfRmdtZ2JBOFB6ZFFnWnJDdEI3T2xWNG9nZEZrcWtkQQ?oc=5",
-            "source": "Portal Resmi Kabupaten Cirebon",
-            "time": "2026-12-11T02:20:12+00:00"
-          },
-          {
-            "title": "BSU 2026 Cair Rp 600.000, Benarkah Dana Dipotong?",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XV21IREp4d3htTlFQNGFFaVNCUVpoSlJqNWVfRXJaMzJKYmRPV3lfaTBVWUlZRGJYeEhEOHBkYVRZRG5nMkZkbC1NZjlCaF9kQmc?oc=5",
-            "source": "Kompas.id",
-            "time": "2026-12-12T08:13:16+00:00"
-          },
-          {
-            "title": "Baleg DPR Godok Aturan Dana Otsus hingga ZEE dalam RUU Pemerintahan Aceh - kumparan.com",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWmQzdmhHeWhDZ3NLZWd5VmhMWHczLWpUT2E3VUJUc3JTSkxEemF2VVlHMjZSemo1LW9NVnRBTlBteFcyYzNZMnJDaFpiTWt2NXNJcFotN1lWcFNyR2F0cTJoZ3FjdjA2bVVTN3VYX3N2UDkyV2wzcmJhYTJUT29teU5UT2NyMjRWVlBKM0l0aEstcDg3SUdSOWVfSnBvb2doTDBsaTdGOWVrdGwzT3hDSUxYb3lTbFJoRUHSAcIBQVVfeXFMTmR1TWdyS1VWeGttUkY0eXcwWEF4RXJySWZBekROTlFBNTIyOHQ2ekFGVnp2WlhyQ2c1YjRVMmNlT19VdVBHOHNtY0ZPbWVpQndnRHRLYndPSmpiMmtib3AtSVVxbTJVenNHRUR2MXppZ2tiRmJfSnYxOWE5N1lRRDRCbU0zeTRCWkVjZlFKQ1RnUTNSVGpLQkVYenVaaDlPbFdyOVlKZTRvYTRTZHdIWV9VeXVIbzRqYzRSWGZLdDAxTXc?oc=5",
-            "source": "Kumparan.com",
-            "time": "2026-12-12T09:45:00+00:00"
-          },
-          {
-            "title": "Jangan Tunggu Tua, Ini Besaran Gaji yang Ideal Disisihkan untuk Dana Pensiun",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaWZoS2hOWVNpaUVDNlRVODdBa2JqYW8zbGdkeHJzTnhCS1R5SVc3d2ZtblB6dDh1N2JZcnhjaC15R1BsVi1MMEgwMWNuYWhMTTJaT3hCRmZFVk5kX2xGSlN3dXBtVUxFeFRRSDNlcktWV2ZZN0kyNnc4dFJjS3hOZzZwSzVTbDJzbkFKMG1oZ1ZlR191QXllaTRDeEVlZEJhV0czcHZJZGpmSm43Q3RnaTV3eWdQY09HY0ptQzJCLTBaelND?oc=5",
-            "source": "Kompas.com",
-            "time": "2026-12-12T07:59:00+00:00"
-          },
-          {
-            "title": "DANA TASPEN JAUHAR USEMAHU RP 358,9, DIDUGA DICAIRKAN TANPA SEPENGETAHUANNYA! SURAT PERNYATAAN JALANI HUKUMAN SUBSIDER JADI KUNCI, BRI MASOHI DIDESAK KEMBALIKAN UANG NASABAH!",
-            "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTnA5M3ZSMHF5ZzREMWpER0FTdzkzN1I5QkFCQVBDbFlxNzFHeGx3ZFo1TkRHS2pyZWs5Qi02Um5JNnF5QXJRc3RMWDNtVDRDQ0VDZHM0SlQ5Vi1hWmxEY3ZCYkJGdWh5clZQZ3hicWpob3JTYUJUYjMzalNWQ1ltSDlKZWJDd2hDVzVIeDAwU1pPRkFKakxmZXBvNGhlQnJRdDhVNk5OSmgzUDFxNUdCMjFVcmZHSlcwM2poSkFFQU1fMGZWdXFZQ1dkWXBfVmwycEZFUEZldlI5UUlCUlhsemxQRjZXSl9zWHFmaXNfSUFXbjg5aWJVREZHZTNpQU9NNlo0RnZRcUhpSDl1MXdJdk9RNmhDVU56aUJWQ0lNbkxhaF9WcmxR?oc=5",
-            "source": "mapikornews.com",
-            "time": "2026-12-12T10:15:41+00:00"
-          },
-          {
-            "title": "BPKH Lampaui Target 2026, Pendaftar Haji Baru Capai 564 Ribu dan Dana Terhimpun Rp16,64 Triliun",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNHJkU3E2S3hKckVmM0tSWXpndUx5WERjVXUzY2VCS091cjllNWZaUm5rcEFmczB1dXZFVVV1S1NKZlhfWFpWNHJYVGtqdjY1ZHZBZlBGVHBoRFlILVFXMTctRlZUWWJBWlBDMFNaODQ1WlBWTjJLQlBibE1XeVpKQ2ZfMTh4c3FsYkNCWnpaMndHQm9pNmNxM0pqQXZNSG1UY0ZkVGZ4cTI4c3cxQW5SZmYtbFJoYlg1b2VaX1g3MTFDWGhXTUlSdkhzQnlnN2c?oc=5",
-            "source": "Badan Pengelola Keuangan Haji",
-            "time": "2026-12-11T04:48:34+00:00"
-          },
-          {
-            "title": "Pemangkasan Dana Desa Meningkat di Tahun 2026",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHhvZXJyUjFMbVBvS0JUNzFtRnltSlp1T0pqLXB6Y1VxcWFYRHdZUnBYX1hpZV91dEs1Sl9fbklfNTQ1cnVOeVlDSEZINll5N09zc0J5Q0hrYVIwdTZQWElDUmJsd3BaZHlKRjFiMVYxbHZiS28xVG94ZE9VX2lCZk1SX0IzUEJkUGV3?oc=5",
-            "source": "InvestorTrust",
-            "time": "2026-12-12T08:56:00+00:00"
-          }
-        ],
-        "電信網路": [
-          {
-            "title": "Telkomsel Hadirkan Posko Siaga di Kawasan Sekumpul",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUTNtLVRpbWNaRkZxZXlkVzNqaktCbjVqdUZ3YVpwR0NFM1hva0RNazRzZkRYY2lUb2pYWFhlU3FsN05qYTY3M3RfVHJZNXBWYXFDaTFQS2h0cFNqOWMwWkdpZFUwd3Y3LXpsdXVmeXBRaGo1ZWpKdkFGdDRWTTJPSEVuekFYOFNYZ2VyMlg0X1gyeGN6ckRQbC1KMA?oc=5",
-            "source": "ANTARA News Kaltara",
-            "time": "2026-12-12T10:40:28+00:00"
-          },
-          {
-            "title": "Penyesuaian Biaya Admin Pembelian Paket Data Smartfren",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTldIOUF2OUJLeDEzSGRjMWMxMDkxYWJ4ZXdqdUxaRExBdlBxSURFbHk0M2t1UUdEeHFneFFoRTlrSHpPUEhlZWY1c3BiUWV6d29CRE1lclJJYTVVV1piQlE5LWNBUUFhZmFiWEtTZ2syXzgxSVNkS0NlX3dYTnp0cEtjYWNwdzkxZzY4WHctcXdRLTI0X0FzZUxTRlBRbnR5cDlpeUxWX3BBZ0pMaExGWHY5M2hDMldtU0tUQ1FockFXQQ?oc=5",
-            "source": "BCA.co.id",
-            "time": "2026-12-11T12:08:59+00:00"
-          },
-          {
-            "title": "Telkomsel Salurkan 2.000 Paket Sembako dan Bantuan Fasilitas Sosial di Cirebon",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQmd3MGphdzZ5blNXSkhTMXFNUU9kakxfYnk5ek5RQXk2SEZMMEJOa0UtcUlSTk5DNnVtRUhfZ05HUm13d08xeFFwbjhlbVVVNFZIVUpTZXFFMllqVUYzcUFEVUNGcVVRbnVOTUt1eVc1YW9PdjlZaTk0ajZCM3VuWTktQUVuMUg4QTY0UVpCd21UaUJCeWd5d3NiRDZ4am94R3RzM0NVZGI4OExra3hWNFlITFlvRER4VTNmS0FzSQ?oc=5",
-            "source": "Banten Ekspres",
-            "time": "2026-12-12T06:47:42+00:00"
-          },
-          {
-            "title": "Liburan Natal dan Tahun Baru di Manado, Telkomsel Siapkan Lima Posko Siaga dan Ragam Promo Pelanggan",
-            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ2RzV1NDbDh4NWVoOWhMM3FuSzZobkdLOGtDVHBlZVdiblYzbWhvS2ZXdU54SUZBODF5WE1QVUVvandzTi0tbF80OUJDbklZdFR3bTNzZDQtbkFUN0JZQnZFcU1FelhjYkZ1X1FaZng0VUtTWmF3RGMyNjk2U2tfaEJjbktWSzlWOGJac3FqWk95VkRMcmplM2J6RXJFRXlQRVFEU1YtZ1NZbFAxdjEyc29aMWNQd1JCbjdEUzVLRFJrb3JZdHNJWkNyVVA?oc=5",
-            "source": "Barometer.co.id",
-            "time": "2026-12-12T02:12:00+00:00"
-          },
-          {
-            "title": "Telkomsel Siagakan 8 Posko Layanan Kawal Momen 5 Rajab Sekumpul, Ada Cek Kesehatan Gratis",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMG5KVUFBMWIxUDhEYXkwVDdXMlFHWEpoeVlvalBJMmdTOUhoLWZwYXdYOUhHVkNJck9DbERPWGNIMjBqVVRRMldZWjY2Y2hoR0w4eWdwVFpqNlVxVktybGNDVlQ1Mm9uLW9CdlU0Sl9WNnhMM1RsTll0cHVua19peEFHOXRTVzdOb25mVFZ1ZDdkX0x2NVdhTE8zSUFxOC1pb0J0U0JNSkg5bkRVeDEtblNR?oc=5",
-            "source": "Niaga.Asia",
-            "time": "2026-12-12T08:55:31+00:00"
-          },
-          {
-            "title": "Jelang NARU, Telkomsel Perkuat Jaringan di Sejumlah Titik Keramaian Sulut dan Gorontalo",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUmRLZTc1VXBkY2FQQ0NDM1pZeTFRaEN4MUJmMnVVYnZ2T19leXNvSlpsOEtTbzVKTmd0NGp5dGlxcUhra1UxUXpxOFY2R3dHT1RCUWdIcVR1WVBuSkVKaGMxUE5QUzdOaGJ0blo4RnRPMEtpZWgybDUtYUEwVS1aMjdQUXRsb1dhY29aT2xKaHN0aURLMlMtbWl6bW5NenZPYVBrRl94QUdmWm9XSkdKem0wX3VQS1NLY1Fpdm5raw?oc=5",
-            "source": "SULUT NEWS TV",
-            "time": "2026-12-12T04:20:34+00:00"
-          },
-          {
-            "title": "Gasak Kabel Gardu PLN Stadion Manakarra hingga Tower Telkomsel, 7 Pemuda Spesialis Pencuri Tembaga di Mamuju Ditangkap Polisi",
-            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdjNiLVZWQ0FqVUJTcXRfeUZsTWRIaFdXVEU0MDROQ1Z1ZTgxQXFURE8yTHFXb1A1VXU2TFkyZFRsbjFNYzJ1dVZmUmV0aVNVdVFlclF3OS1oU3dtaXN6dkdKN0p2QU51TDBtbmlSU0hNZzIzWVFMTEVyNGE4ZTdvS0IwOENGTnlWd0k1c1JLNDVJclNKWGs0cnlndTBfb2VvQUZSZWRBdFp5STEwbHlJenhoSW1WdnF2aXcwX1JfbFFxWFdMVlJvRGRqVWtVWjVQS3RCamtBSmlZYmYxdktoZDNJN2stUQ?oc=5",
-            "source": "berandasulsel.com",
-            "time": "2026-12-12T06:49:21+00:00"
-          },
-          {
-            "title": "Jelang Nataru, Telkomsel Bagikan Cara Aktifkan Nomor SIMPATI",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcU5xOGRxTnkxSmJxdzVfdGJaR2FTbXRHUW1obkhwaDJ2bDJha2VkS3FOMG9HN01XQzIzendDTXotMEhRZDFVaGVpbnFVS2plSWNjV2FRX2ZkTmNRTU92MElBdWY1d1dENmNrNjZidThlVml5MGZMZDBRUlBWbm1Jel9rQ21Sc3NjYTVlN3JERGQyZHhNbDZRdzRmVkw?oc=5",
-            "source": "Sulteng Raya",
-            "time": "2026-12-12T02:47:22+00:00"
-          }
-        ],
-        "遊戲產業": [
-          {
-            "title": "The Game Awards 2026: Where Winds Meet Jadi Game Mobile Terbaik",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR1pIcGFGT1lNUU5DVGxOMk5BcFVKb1lxTDBBWTEtNHhWMUR5YVQ4MkYzaWh3VV81NmtVbFdvSzJadG11UHpZMkQxN0dxWFppUXZTYjNlVjVsUXdIV1ozUE9xOEw4T3JxOWQxYWd6RVpfRTdObVZMTDRGUHdRX05jSFBJWEo4N2s0YXdSVU5XenhtSkw2ejdsaHZNRWdJRTI5anp2X1c0d011Z9IBrwFBVV95cUxQcUY5WmpiOTIwbDVyOE9XYmZZOVFaYk5yZUx0YkN4a0RRZVFySDRXd0pOVDB1Y2pHYnE0RkIxU002eGtlZXpIRDZYT3NpRFpwSFhJdVlTRjJsSUhOMTBJOEp4cUgwYzdkY1M3NThEVnU5WFlMNGRYNnlWSi1GZTlvMkI2aGlHTnBYMUNmNnN3NER1UXoyOERlQVdNc2M3NURRTHpZU0M3RnFUUy0yRERr?oc=5",
-            "source": "detikInet",
-            "time": "2026-12-11T09:40:19+00:00"
-          }
-        ],
-        "流行文化": [
-          {
-            "title": "Viral WNA Perempuan Punya Kafe di Bali, Netizen Pertanyakan Legalitas",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYjY3b05MWm1ObnZmUFlDenFpQ0ZNaEIxVnQtQkY4WlUtMFVKV3JxWnh5U3MzbTFYUmZLcHpBZVRfckU0eGVUZmlscDlOaGEzbWtWVDVDYl9BWmU3ZmpncmloTnF6Z0R1alU3MExibFZETmJtSzVLRUx0OXRqRXRPNnpGUVhhdHV3OC1PTC0ybnFTTk9KMERwbTRjdHpIV2VVMzVDNEFhM0lUWS1sZGNaOThR0gG3AUFVX3lxTE1KV0J5YjdGcjFNaFlmY2FEaDhnbWkwNExLVXVkWFJvdlU4ck03NnVkV1VHckFXMU1manBuTXUydm9oQkVVXzh5ODJpWURnQ2dqUWZHNU9zTXV0QS1OWUtWelM2bjk0ZFlqajBDN3IxMW9tQ3FQQjNoRnFrRmZVYVN2MmlDLXJHcVNUZm5ObUlKdjEtLWRIRUIwQl9mbkpEdFg2R2IwczlxSGFJelRsb291dzVBODdmQQ?oc=5",
-            "source": "detikcom",
-            "time": "2026-12-11T11:06:40+00:00"
-          },
-          {
-            "title": "Berita Duka: Punch Mati, Monyet yang Viral Peluk Boneka Orang Utan",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU1JXRXJZbUFoSnBKVXNSQXNIb3kzZkluWFl3VndwN3JONnZTLUU3U21uYW9sSk9rR0xRSEpYWmVSM0o2S1pNbW9jOFphMjNrZjVNY1dBVDhYcHpKclBnTDJ6NWNPNkNQUFJlTzUzU1FsVDFMWGVrdi1wVWtlQ1RXb2IzQlljcE1pVGxWZ1RWbVdKUGlVODdyS2QwWjNmTVR1Y3FFVkx3TjlFRkU0VGtWZHJVRTdtenYyUU1neGppOHlsQQ?oc=5",
-            "source": "CNBC Indonesia",
-            "time": "2026-12-11T10:00:00+00:00"
-          },
-          {
-            "title": "Jalan Usaha Tani Baru Siap Sudah Retak, Setelah Viral Baru Diperbaiki Pelaksana CV. Cahaya Jingga",
-            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQUwwajFGdENXZFM4c3NvRS05M2lsS1FQWmpISjhQbHR5a1hFY2Rob3psMzJpVEItakctNGotLVdic1lFcF9zX0szZ1FBRHZac1RVTmI1dW5FbWVRTEE4MkJMbnBnZllCcWhXeDFFZHhUaS1adTlCYU4zTUp2Y0VvOU15TlEyazAybkRvZ3Z5SnRBMEREMGJCZjNtU1NudXVGam14U2d6T3dKNmdxMWhLWUxFMl90TjhLU1JJSkxROWdyTE1ZZXpISk1PV05WZUYtVC1GMnRxaWVwcGJrSEhWaw?oc=5",
-            "source": "Transparansi Indonesia",
-            "time": "2026-12-11T13:23:17+00:00"
-          },
-          {
-            "title": "Viral! Bayi Laki-Laki Ditemukan di Tempat Sampah Tangsel, Saksi Sempat Dengar Teriakan Tangisan",
-            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT0lOcVBVRXFlNHAzNU1odFJqOUM3ejdhTHNXYjc4V18yRFNSVlVSNzhlOGZPVzF1bWpPWXJvUmgzbmNKYlNzTXJIcXNuNlpkOVBHMmJzOGloVjVqaERVaG54QjA3a1p3UUxWUjdFakdWTEliSC14SG9YTlBfNzR5VURGdHBhRlBFZ2dVaTNLakg0RndpTHlwNjI4NTV4ZWh4dXl5MDBzQjdkRG9vV3dPc1NmcHdLbHA0Z1dLS29faGZob2NELTl2VjR3UVo?oc=5",
-            "source": "MPN Indonesia",
-            "time": "2026-12-11T06:01:55+00:00"
-          },
-          {
-            "title": "Viral Pecel Lele Pakai Minyak 'Glowing' hingga Nasgor Buka Malam di Jakarta",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmJpeGVlMXIxN3Z2eExjOVgxXzhMSDU5VDIwaFphaUY5akNETFp6dGhHeVBBTmhpUUVEWVRjNnVnQ0owM25rV0lpT0tiOTVjUUdyY1lxbENRVEtRb0lpT0dMVTlvSWZTdTFGbElJYUJlYkxiQkZZZUVDMEVkUzVwVHctcTNtQWRCOVJzWHNEY1IxOG42VkpSd2NRNnE1T1BtVlRjMG9fVmczSzhsd2ctb2ZPQWthM21qdUHSAb8BQVVfeXFMTnFfNUdVbVRIbjNfVXJib1RFVno2SExYd2hPQ3JKYnV0bWhJVDI3b2Z4cmdSQzl5bHE5TFAyYWV5Z2YyYzlMNUhWQktCRGs5TjVhaUdEZVE1eTFyR2FrNFhYd05HLW8zRHNJRVAzQkF5QnlNczFsWEJuZlByWDBBalNhMXR6MXB1TGxWRmFDTTZzTVpqTVlrNklmZk4xOEEwb0VZSFR5THhFcVpBbEgyUk1TLVhkc0cxTURQbW5WZkU?oc=5",
-            "source": "detikFood",
-            "time": "2026-12-11T03:30:04+00:00"
-          },
-          {
-            "title": "Amran Wakil Presiden Prabowo, Namanya Langsung Viral di Medsos",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbW9WYnFKNWNXWmVSVk9JSGZyVkFpVlNhbkVvU1llM3R5cFJTcVJ3Mkd5N3V2eVE2QlF0VWV4S2c0b0l2b1dhWlh6bHBMZUJ5T3JjVjIxTmppOFM5M01ZN0lJU2lRZzJIQkN2MVc3QWN1alNQTk5fVmlRZzNtRVdQQjMzblpoS290SFVGQkxtVVEzdTdYdERXWTFhNjhTU2EzMTB3cFhrRVpYRV9leU41cTg0ZlRxMlFHcTJoMVp3?oc=5",
-            "source": "CNBC Indonesia",
-            "time": "2026-12-11T08:31:15+00:00"
-          }
-        ],
-        "重大事件": [
-          {
-            "title": "Gempa Bumi Magnitudo 4,1 Guncang Tenggara Pesisir Selatan Usai Maghrib, Warga Diimbau Tetap Tenang dan Waspada",
-            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbnFkMExySkZSTHppVV9UUDUwa3ZNU3gtQVBNWW1BUzBmOWRuUnBaQmxTU1ZrREFFanR2NGhmTE1qcS1XTVcwRDRFWkVRVWFJZENMdWhHaHdQbVpVYlUyaGJzQjhHNllrRGhTZmVRNERRTFhLNkkyUzdKcnpaTTVMTVFpdXhOaTV6MGpLWHNPR21Pd0dOUDhrOXg4SEhVSlZyeXZ2QkEtRmZMdTBUZEZwa3p5VHBoUGVEalo2QkRzVWJVNmtOdzhhMEpGVzd2eEVMYS1DVF9R?oc=5",
-            "source": "Pemerintah Kabupaten Pesisir Selatan",
-            "time": "2026-12-11T12:03:15+00:00"
-          },
-          {
-            "title": "Bersih dari Korupsi, Kuatkan Integritas Pengawasan Pemilu",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnFpSk05cnNfbU1XTlJIa2ZQVkx0UWRpdkxCQllzeExNeWt3amRDMV9YS1FGX0xoNXJ0Tm1lcVN3QV93STVRamE3WVR6a0lNSnNlQ3UyYkFnajBYaU5nZnF0MmNBcXVIWHFkVEZGNGNfbkZYYUhYdzlWVTRwMjFLMS1SZk16TzhmbWJYamRFY2kyY19lLTRYV1ln?oc=5",
-            "source": "Bawaslu Kabupaten Tegal",
-            "time": "2026-12-12T04:15:24+00:00"
-          },
-          {
-            "title": "Gempa Bumi Bermagnitudo 3.0 Guncang Nias Selatan, Sumut",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbHVFNkZhZjJmLXQwbWxsYTVhR3hYYW5SNDhVcWY0U0J3OHhZUzBrYzg3NXpER2dDLVFHWS1CRGlaTldWNF9UWjVsMnBIRjdDdUFuYVFkck1UenBTTFlkMVI5c2Z0X3pES3hRSXFMNkRiNDZGMU5aVjVDbkl1cDhOZnNLazJVVlRrWHZDTkhzaFY1MWJRZWQyTWZB?oc=5",
-            "source": "Tribratanews",
-            "time": "2026-12-12T07:38:00+00:00"
-          },
-          {
-            "title": "Revisi UU Pemilu 2029 dan Keterwakilan Perempuan",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82TE9UOWZRa0ZKS2NlYzliUGVYbjVQQ0hHWHdXZkFHN0FHOE4xbjExazhPSTg3emQ3TnFVUnNPY2t3eXgtcTNiTnhqRnM5V0JZcHdya2JGWQ?oc=5",
-            "source": "UMY",
-            "time": "2026-12-12T05:51:00+00:00"
-          },
-          {
-            "title": "NasDem Matangkan Persiapan Pemilu 2029 Lewat Laga Perubahan 3.0",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTTE4V0hJT0FaakxETFBWeGJ3NFVtY1EtZ3k5TWE3dU5kVmNDczVyYmlMcDA4aGFObUI2MUJ4eDlxWmZNUlI0dndnZnVhd0xpS1BhNmJWZ2VXeE9nbENWTWR6eE9BeWk2NTdfc1RNcFFVbUtydzJSanJmZDYtUWthYjRRSE9RQmpJTThLelZvdktuTUNqOHVxZFlyNF96Tmhw?oc=5",
-            "source": "Partai NasDem",
-            "time": "2026-12-12T00:47:49+00:00"
-          },
-          {
-            "title": "BPBD Garut Gelar Simulasi Kesiapsiagaan Hadapi Bencana Banjir Bandang",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWxlUHhWaEplSHNjY0hwbmdMeXlSQmhQVkZRb2ZidmxTRDIyc3ZCczJISHpDYjhEdUZzUTdNNUVWc05HaHdsRVRpOGwxa3doYUN2cXNxOXBiS0JFdmYtaTB0T25EQXpYTjBIemlVcG5yWG5wMVQybmY0TXE5LVoxU3Rheno1YXU3MEQyVEdLUTJlclJCaEY1RlFEZ21EVmFTVXJBd3QxeGo1Zw?oc=5",
-            "source": "Jabarprov",
-            "time": "2026-12-11T00:17:33+00:00"
-          },
-          {
-            "title": "Ruslan Daud : Penanganan Banjir Aceh Harus Komprehensif dan Terintegrasi",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTnZVUUlUQWtWVk1jclJpSk9wazBaMU5adkpyMmFhMWp6OWxUdEYtSkVLM0U0ZkxGWjlEcUVJSGc1cGVlcXBFMEtLLUdWaEFyQjBLRDJsWUtwRURuYUEzTGRvenRyUDNXNlRiT1N4SVNBUGxUY05xeE9EenVVU2xsLVpITHIyU29LNk15TThfWTEwS3lUNXByZURab2lXMnBVZDhiZm5JTFNFYlNH?oc=5",
-            "source": "FPKB DPR RI",
-            "time": "2026-12-12T11:29:41+00:00"
-          },
-          {
-            "title": "Pekanbaru Diguyur Hujan, Banjir Sebabkan Macet di Sejumlah Ruas Jalan",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd2NWWHlDaWE2NHpaLW9ZVUhCaExFci1PeEZPV2lqTWg1YjZmNWtXTTR0RmcwNFRKMlhzb1BZcjhPTV81OG0xajRCcW1ER25UOGs5UU5RUTdETndlbWNHQlp6V0Z4ckFYZ3dHekFENEVWNVdPS2g3Ylk3N3I1OHFYc3ZWQ3NMSUtUem4xd2RBSTVndnd6My1Vb2pZdjIyYUhYOV9RTFZKcTBXOXB0TVIyTTV2aFVMY3dQQmFOWl9UNzhkdw?oc=5",
-            "source": "CAKAPLAH.com",
-            "time": "2026-12-12T04:18:00+00:00"
-          }
-        ]
-      },
-      "rates": {
-        "USD_IDR": 18411.5,
-        "TWD_IDR": 556.69,
-        "JPY_IDR": 114.13,
-        "fetched_at": "2026-12-12T20:00:20.366423+08:00",
-        "USD_IDR_change": 0.07,
-        "TWD_IDR_change": 0.07,
-        "JPY_IDR_change": 0.13
       }
     }
   }
